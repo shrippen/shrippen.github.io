@@ -95,6 +95,7 @@ Releases from before this rule are backfilled from the history and the old notes
 | Kimai Holiday Bundle | 1.0.0 |
 | Knust | 1.5.0 (Gitea/GitHub releases only for 1.5.0) |
 | Kladde | 0.1.0 |
+| Klappe Companion | 0.1.0 |
 | Kurrent | 0.1.0 |
 | Leuchtfeuer | 1.0.2 (1.0.0 and 1.0.1 never built) |
 | Mitori | 0.1.0 |

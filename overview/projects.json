@@ -114,6 +114,15 @@
       }
     },
     {
+      "id": "klappe-companion",
+      "group": "tools",
+      "page_live": true,
+      "tagline": {
+        "en": "The film set on your phone: a VFX data sheet for takes and splats, light for the greenscreen and a viewfinder with your film camera's lenses. Works offline, shared over your own server.",
+        "de": "Der Drehort auf dem Handy: VFX-Datenblatt für Takes und Splats, Licht für den Greenscreen und ein Sucher mit den Objektiven deiner Filmkamera. Geht ohne Netz, geteilt über den eigenen Server."
+      }
+    },
+    {
       "id": "leuchtfeuer",
       "group": "tools",
       "page_live": true,

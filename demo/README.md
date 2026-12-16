@@ -133,7 +133,7 @@ Screenshots are taken once per language.
 | `health.json` | `health`: Mara's watch (steps, sleep, pulse, resting pulse, mood by day), her readings (weight, blood pressure, body fat), last night's sleep stages, the Android sync status with the app order for sleep and trainings; for Kladde |
 | `dojo.json` | `dojo`: Emi's Aikido and Shinki Toho practice as Mitori shows it (ratings of programme entries, notes, mock exams, passed grades, the course calendar, a course notebook, the planned exam); for Mitori |
 | `story.json` | Graufeld (with `stream`, the night programme as a live production, and `reading`, a live reading with moods for lmix's Moods page), the hidden layer |
-| `klappe.json` | `klappe`: Klappe's example project, scene 14 of *Nachtwache* in the Graufeld lighthouse (roles, the watch room's set, script, blocking, cameras, lights, shots), in the field names and units of Klappe's project format; for Klappe |
+| `klappe.json` | `klappe`: Klappe's example project, scene 14 of *Nachtwache* in the Graufeld lighthouse (roles, the watch room's set, script, blocking, cameras, lights, shots), in the field names and units of Klappe's project format; for Klappe. `set`: Klappe Companion's VFX data sheet for that scene (two shooting days (DT01, DT02, as the app names them), 8 takes and 3 splats, the last take with open fields), in the field ids of the app's standard template; for Klappe Companion |
 | `it_docs.json` | Hansei's vault: hosts, rules, batches, review and AI providers, the demo AI's script; note texts in `it_docs/<lang>/` |
 
 Every section says what it is for in a `note` (left out of release samples). Service
@@ -181,6 +181,7 @@ owner on 2026-11-14: Klappe ships the example project that its generator derives
 | Mitori | `demo/start.sh [de\|en] [leinen\|kante\|shinki]` (demo build `-DMITORI_DEMO=ON`: Emi's practice from `dojo`, scratch folders, no videos, the course calendar from a local file) |
 | lmix | `demo/start.sh [de\|en]` (engine, lmix-core and the Qt Console with the Sendehaus stream; synthetic pictures) |
 | Klappe | `demo/start.sh [de\|en]` (the app as it is, own settings and cache folders, a copy of the example project generated from `klappe`) |
+| Klappe Companion | `demo/start.sh [de\|en]` (`-DCOMPANION_DEMO=ON`; `crates/demo` writes the data from `set` through the app's session, scratch XDG folders, a phone-sized window; shots in a virtual X server) |
 | Klecks | `demo/start.sh [de\|en]` (own home with library and settings; the room of `splats` rendered to photos and a clip in Blender, copied to `Aufnahmen/`) |
 | Jidoka | `go run ./cmd/jidoka demo [de\|en]` (non-release build: jobs folder and 30 days of runs from `jobs`, channels point to `.invalid` hosts) |
 

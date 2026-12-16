@@ -200,5 +200,254 @@
         ]
       }
     ]
+  },
+  "set": {
+    "note": "Klappe Companion's VFX data sheet for scene 14 of Nachtwache (see klappe): two shooting days at the lighthouse, one slate per shot of the plan (picture = scene number, setup = the shot's number after the dot, 14.1 to 14.5; its camera and lens as in `shots`). Field ids are those of the app's standard template (Companion's `vfx.field.<id>`); a take lists only what it changes against the one before (the app carries the rest over), `null` clears a value, `lens` names a lens below, `filter` a filter of the standard list by name, a distance is {reach, unit}. Splat `checks` are the checklist of the scan, left out means open. The last take is cut short on purpose: aperture, height and focus are open. Dates are `@date±N` from today (the last day is today), times local `HH:MM`.",
+    "project": "{{klappe.title}}",
+    "picture": "{{klappe.scenes.0.number}}",
+    "lenses": [
+      {
+        "id": "p24",
+        "name": "Aurel Prime 24 mm",
+        "focal_mm": 24,
+        "optics": "spherical"
+      },
+      {
+        "id": "p35",
+        "name": "Aurel Prime 35 mm",
+        "focal_mm": 35,
+        "optics": "spherical"
+      },
+      {
+        "id": "p50",
+        "name": "Aurel Prime 50 mm",
+        "focal_mm": 50,
+        "optics": "spherical"
+      },
+      {
+        "id": "p85",
+        "name": "Aurel Prime 85 mm",
+        "focal_mm": 85,
+        "optics": "spherical"
+      }
+    ],
+    "days": [
+      {
+        "id": "tag1",
+        "name": "DT01",
+        "date": "@date-1",
+        "splats": [
+          {
+            "id": "scan1",
+            "time": "19:10",
+            "room": {
+              "de": "Wachraum",
+              "en": "Watch room"
+            },
+            "light": {
+              "de": "Leuchtfeuer an, Läden zu",
+              "en": "Beacon on, shutters closed"
+            },
+            "checks": {
+              "splat_pattern": true,
+              "splat_colorcard": true,
+              "splat_light": true,
+              "splat_distometer": true,
+              "splat_osmo": true,
+              "splat_nikon": true
+            }
+          },
+          {
+            "id": "scan2",
+            "time": "23:50",
+            "room": {
+              "de": "Wachraum",
+              "en": "Watch room"
+            },
+            "light": {
+              "de": "Leuchtfeuer aus, Schreibtischlampe an",
+              "en": "Beacon off, desk lamp on"
+            },
+            "checks": {
+              "splat_pattern": true,
+              "splat_colorcard": true,
+              "splat_light": true,
+              "splat_distometer": true,
+              "splat_osmo": true,
+              "splat_nikon": false
+            }
+          }
+        ],
+        "takes": [
+          {
+            "setup": "1",
+            "time": "21:40",
+            "splat": "scan1",
+            "values": {
+              "iso": 800,
+              "kelvin": 3200,
+              "fps": 24,
+              "shutter": "180°",
+              "tripod": true,
+              "osmo": true,
+              "ring": "band",
+              "pattern": false,
+              "lens": "p24",
+              "aperture": 4,
+              "height": 150,
+              "focus_start": {
+                "reach": 1.9,
+                "unit": "m"
+              },
+              "focus_end": {
+                "reach": 1.9,
+                "unit": "m"
+              },
+              "hdri": true
+            }
+          },
+          {
+            "setup": "1",
+            "time": "21:52",
+            "splat": "scan1",
+            "values": {
+              "aperture": 5.6
+            }
+          },
+          {
+            "setup": "2",
+            "time": "22:35",
+            "splat": "scan1",
+            "values": {
+              "lens": "p50",
+              "aperture": 2.8,
+              "height": 140,
+              "focus_start": {
+                "reach": 2.1,
+                "unit": "m"
+              },
+              "focus_end": {
+                "reach": 2.1,
+                "unit": "m"
+              },
+              "filter": [
+                {
+                  "filter": "Pol"
+                }
+              ],
+              "hdri": false
+            }
+          },
+          {
+            "setup": "2",
+            "time": "22:47",
+            "splat": "scan1",
+            "values": {
+              "aperture": 4
+            }
+          },
+          {
+            "setup": "3",
+            "time": "23:30",
+            "splat": "scan1",
+            "values": {
+              "lens": "p35",
+              "aperture": 4,
+              "tripod": false,
+              "height": null,
+              "focus_start": {
+                "reach": 3.0,
+                "unit": "m"
+              },
+              "focus_end": {
+                "reach": 2.1,
+                "unit": "m"
+              },
+              "filter": [],
+              "hdri": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "tag2",
+        "name": "DT02",
+        "date": "@date+0",
+        "splats": [
+          {
+            "id": "scan3",
+            "time": "20:20",
+            "room": {
+              "de": "Wachraum",
+              "en": "Watch room"
+            },
+            "light": {
+              "de": "Leuchtfeuer an",
+              "en": "Beacon on"
+            },
+            "checks": {
+              "splat_pattern": true,
+              "splat_colorcard": true,
+              "splat_light": true
+            }
+          }
+        ],
+        "takes": [
+          {
+            "setup": "4",
+            "time": "20:50",
+            "splat": "scan3",
+            "values": {
+              "iso": 1600,
+              "kelvin": 3200,
+              "fps": 24,
+              "shutter": "180°",
+              "tripod": true,
+              "osmo": true,
+              "ring": "band",
+              "pattern": false,
+              "lens": "p85",
+              "aperture": 2,
+              "height": 140,
+              "focus_start": {
+                "reach": 2.1,
+                "unit": "m"
+              },
+              "focus_end": {
+                "reach": 2.1,
+                "unit": "m"
+              },
+              "filter": [
+                {
+                  "filter": "Pol"
+                }
+              ],
+              "hdri": false
+            }
+          },
+          {
+            "setup": "4",
+            "time": "21:02",
+            "splat": "scan3",
+            "values": {
+              "aperture": 2.8
+            }
+          },
+          {
+            "setup": "5",
+            "time": "21:40",
+            "splat": "scan3",
+            "values": {
+              "lens": "p24",
+              "aperture": null,
+              "height": null,
+              "focus_start": null,
+              "focus_end": null,
+              "hdri": false
+            }
+          }
+        ]
+      }
+    ]
   }
 }

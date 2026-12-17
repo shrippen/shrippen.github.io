@@ -2,9 +2,9 @@
   "format": 1,
   "projects": {
     "andon": {
-      "version": "0.8.0",
-      "date": "2026-11-03",
-      "url": "https://github.com/shrippen/andon/releases/tag/v0.8.0"
+      "version": "0.9.0",
+      "date": "2026-12-17",
+      "url": "https://github.com/shrippen/andon/releases/tag/v0.9.0"
     },
     "companion-mpris": {
       "version": "1.0.0",
@@ -82,9 +82,9 @@
       "url": "https://github.com/shrippen/PaperTTY/releases/tag/v1.0.0"
     },
     "plasmai": {
-      "version": "2.7.0",
-      "date": "2026-11-10",
-      "url": "https://github.com/shrippen/Plasmai/releases/tag/v2.7.0"
+      "version": "2.8.0",
+      "date": "2026-12-17",
+      "url": "https://github.com/shrippen/Plasmai/releases/tag/v2.8.0"
     },
     "resolve-linux-vst": {
       "version": "2.0.1",

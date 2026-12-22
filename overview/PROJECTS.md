@@ -67,7 +67,7 @@ writes `docs/shots/<name>-<lang>[-<theme>].webp`, and `demo/tools/use-shots.py` 
 (DE/EN pairs via the language switch). The table above describes the older hand-made images that are still on
 the pages where no demo shot replaces them. Still by hand: the Dolphin context menu and progress dialog
 (native KDE windows) and the Companion button page (companion-mpris does not start as a dev module in
-Companion 5.0.6). Kintsugi is known but stays internal, so it has no demo and no page.
+Companion 5.0.6). Kintsugi is known but stays internal, so it has no demo and no page; `sites.json` lists it without `url`, only for `docs/versions.json`.
 
 ## Changelog on every landing page
 

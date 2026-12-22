@@ -23,7 +23,7 @@
 | `projects` | key = project id from `overview/sites.json` |
 | `version` | tag of the latest release without a leading `v`; no drafts, no pre-releases |
 | `date` | release date, `YYYY-MM-DD` |
-| `url` | release page on the GitHub mirror (the Gitea repos are not public) |
+| `url` | release page on the GitHub mirror (the Gitea repos are not public). A project without `url` in `sites.json` has no page and no mirror (Kintsugi); its release page on Gitea is linked and needs a login |
 
 Comparison: the parts of `version` separated by `.` are compared as numbers (`0.10.0` > `0.9.3`), missing parts count as 0, anything after `-` or `+` is ignored. A client shows the hint only when `version` is greater than its own.
 

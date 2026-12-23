@@ -29,7 +29,7 @@ shrippen.github.io/
 │   └── v1/                ← Kante's build, copied from ../Kante/docs/v1 (shrippen.css, shrippen.js, fonts, knust-palette.css)
 ├── overview/
 │   ├── projects.json      ← projects on the overview page
-│   ├── sites.json         ← all project landing pages (id, name, folder, URL)
+│   ├── sites.json         ← all project landing pages (id, name, folder, URL; no URL for a project without a page)
 │   ├── PROJECTS.md        ← landing-page status, checklist for new projects
 │   ├── preview/           ← local preview server and UI, todos.json
 │   └── tools/             ← build-overview.py, make-social.py

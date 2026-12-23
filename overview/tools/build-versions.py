@@ -5,6 +5,7 @@ For each project in overview/sites.json whose folder sits next to this repo and 
 is on git.arianw.de, asks Gitea for the latest release (no drafts, no pre-releases) through
 `gt api` (the Gitea CLI, logged in to git.arianw.de) and links the release page on the GitHub mirror, because the
 Gitea repos are not public. Warns when the mirror does not have the release yet.
+A project without a page ("url") has no mirror either: its release page on Gitea is linked.
 Format and clients: overview/VERSIONS.md.
 Usage: python3 overview/tools/build-versions.py   (after tagging a release; needs gt and network)
 """
@@ -68,9 +69,10 @@ def on_mirror(url):
 def main():
     projects = {}
     for site in json.loads((OVERVIEW / "sites.json").read_text(encoding="utf-8")):
+        has_page = "url" in site
         # same rule as build-overview.py; a page inside another repo ("repo" with a path) has no own releases
-        github = site.get("repo") or site["url"].split("shrippen.github.io/", 1)[1].split("/", 1)[0]
-        if not github or "/" in github:
+        github = site.get("repo") or (site["url"].split("shrippen.github.io/", 1)[1].split("/", 1)[0] if has_page else "")
+        if has_page and (not github or "/" in github):
             continue
         folder = ROOT / site["dir"]
         if not folder.is_dir():
@@ -87,8 +89,8 @@ def main():
         # Only the project's own versions ("v1.2.3", "1.3"); "knust-v1.5.0" in Kante is Knust's
         if not VERSION_TAG.match(tag):
             continue
-        url = f"{GITHUB}/{github}/releases/tag/{tag}"
-        if not on_mirror(url):
+        url = f"{GITHUB}/{github}/releases/tag/{tag}" if has_page else release["html_url"]
+        if has_page and not on_mirror(url):
             print(f"warning: {site['id']} {tag} is not on the GitHub mirror yet: {url}", file=sys.stderr)
         projects[site["id"]] = {
             "version": tag.removeprefix("v"),

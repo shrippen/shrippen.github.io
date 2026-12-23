@@ -94,6 +94,9 @@ def main():
     sites = json.loads((OVERVIEW / "sites.json").read_text(encoding="utf-8"))
     wanted = set(sys.argv[1:])
     for site in sites:
+        # no page, no preview image (Kintsugi is only listed for its releases)
+        if "url" not in site:
+            continue
         if not wanted or site["id"] in wanted:
             render(site)
 

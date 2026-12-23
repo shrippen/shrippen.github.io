@@ -163,7 +163,8 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         url = urlparse(self.path)
         path = unquote(url.path)
-        sites = {s["id"]: s for s in load_json("sites.json")}
+        # projects without a page (Kintsugi) have nothing to preview
+        sites = {s["id"]: s for s in load_json("sites.json") if "url" in s}
 
         if path == "/":
             return self.send_file(HERE, "index.html")

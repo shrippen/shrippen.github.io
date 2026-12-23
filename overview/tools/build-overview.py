@@ -74,6 +74,12 @@ def group_html(group, projects, sites):
     return f'<section class="section" id="{group["id"]}">{heading}</section>\n<section class="features">\n{cards}</section>\n'
 
 
+# The script rule of Kante's page template (templates/landing.html), word for word
+SCRIPT_RULE = """
+<!-- Scripts only from this site and the visitor counter, none written into the page: put them in a file. -->
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' https://shrippen.github.io https://um.arianw.de; worker-src 'self' https://shrippen.github.io blob:; object-src 'none'; base-uri 'none'">"""
+
+
 def page(data, sites):
     groups = {g["id"]: g for g in data["groups"]}
     body = ""
@@ -96,7 +102,7 @@ def page(data, sites):
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8">{SCRIPT_RULE}
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>shrippen — Open-source tools</title>
 <meta name="description" content="{desc}">

@@ -262,14 +262,14 @@
       var px = pts[0][best][0], labels = list(svg, 'labels');
       probe.setAttribute('x1', px); probe.setAttribute('x2', px); probe.setAttribute('y1', vb.y); probe.setAttribute('y2', vb.y + vb.height);
       probe.style.display = '';
-      var html = labels[best] ? '<b>' + labels[best] + '</b>' : '';
+      var html = labels[best] ? '<b>' + esc(labels[best]) + '</b>' : '';
       // 7 px marks also in a stretched chart (preserveAspectRatio="none").
       var mw = 7 * vb.width / r.width, mh = 7 * vb.height / r.height;
       [].forEach.call(lines, function (l, i) {
         var p = pts[i][best]; if (!p) return;
         marks[i].setAttribute('width', mw); marks[i].setAttribute('height', mh);
         marks[i].setAttribute('x', p[0] - mw / 2); marks[i].setAttribute('y', p[1] - mh / 2); marks[i].style.display = '';
-        html += list(l, 'values')[best] + (svg.dataset.unit || '') + ' ';
+        html += esc(list(l, 'values')[best] + (svg.dataset.unit || '')) + ' ';
       });
       readTip(wrap, tip, html, (px - vb.x) / vb.width * r.width, r.width);
       return true;
@@ -379,7 +379,7 @@
     // fresh(el)        new data arrived: a 2px line runs along the bottom edge of the tile
     // stale(el, on, t) data is old: the tile dims, warning stripes sit on its bottom edge, t is the age
     // edit(box, on)    edit mode: tier bars turn cyan, brackets appear one after the other
-    // settle(el, from) after a drop: the element glides from `from` (a DOMRect) into place with a small overshoot
+    // settle(el, from) after a drop: the element glides from `from` (a DOMRect) into place with a small overshoot (Gold: none)
     var K = window.Kante = window.Kante || {};
     K.fresh = function (el) {
       if (!moving || !el) return;
@@ -424,7 +424,7 @@
       var dx = from.left - to.left, dy = from.top - to.top;
       if (!dx && !dy) return;
       el.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px)' }, { transform: 'none' }],
-                 { duration: 380, easing: 'cubic-bezier(.3,1.5,.5,1)' });
+                 { duration: 380, easing: getComputedStyle(document.documentElement).getPropertyValue('--ease-snap').trim() || 'ease' });
     };
     return K;
   }
@@ -573,6 +573,26 @@
     initEntrances();
   });
 })();
+
+(function () {
+  // ── Explanation behind a "?" (details.help) ──────────────────────────
+  // It hangs at its "?", wherever that stands. Where it would stick out of the window, it moves
+  // in: --help-shift, used by CSS. Again when the window changes while it is open.
+  const EDGE = 8;
+  function fit(help) {
+    const text = help.querySelector('.help-text');
+    if (!text) { return; }
+    text.style.removeProperty('--help-shift');
+    const r = text.getBoundingClientRect(), right = document.documentElement.clientWidth - EDGE;
+    const shift = Math.max(EDGE - r.left, Math.min(0, right - r.right));
+    if (shift) { text.style.setProperty('--help-shift', shift + 'px'); }
+  }
+  // toggle does not bubble: listen while capturing.
+  document.addEventListener('toggle', function (e) {
+    if (e.target.matches('details.help[open]')) { fit(e.target); }
+  }, true);
+  addEventListener('resize', function () { document.querySelectorAll('details.help[open]').forEach(fit); });
+})();
 /* Kante v1 — transitions. build.sh appends this file to docs/v1/shrippen.js.
  * window.Kante.leave / enter   a row, toast or dialog goes or comes, its neighbours glide
  * window.Kante.wipe            a change of the whole page behind a 45 degree edge
@@ -581,7 +601,10 @@
 (function () {
   var d = document, h = d.documentElement;
   var K = window.Kante = window.Kante || {};
-  var EASE = 'cubic-bezier(.2,.8,.2,1)', LEAVE_MS = 160, GLIDE_MS = 240, wipes = 0;
+  var LEAVE_MS = 160, GLIDE_MS = 240, wipes = 0;
+
+  // From the theme that is on
+  function easeOut() { return getComputedStyle(h).getPropertyValue('--ease-out').trim() || 'ease'; }
 
   function moving() { return h.classList.contains('motion'); }
 
@@ -589,7 +612,7 @@
 
   function glide(el, dx, dy) {
     if (!dx && !dy) { return; }
-    el.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px)' }, { transform: 'none' }], { duration: GLIDE_MS, easing: EASE });
+    el.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px)' }, { transform: 'none' }], { duration: GLIDE_MS, easing: easeOut() });
   }
 
   function others(el) {
@@ -630,7 +653,7 @@
     var places = below.map(function (b) { return b.getBoundingClientRect(); });
     var step = below.length ? places[0].top - top : 0;
     below.forEach(function (b, i) { if (onScreen(places[i])) { glide(b, 0, -step); } });
-    el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: GLIDE_MS, easing: EASE });
+    el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: GLIDE_MS, easing: easeOut() });
   };
 
   // wipe(change): runs change (e.g. switches data-theme); the new look moves in behind the edge.

@@ -22,5 +22,6 @@
   {"id": "klappe-companion", "name": "Klappe Companion", "dir": "klappe-companion", "url": "https://shrippen.github.io/klappe-companion/"},
   {"id": "leuchtfeuer", "name": "Leuchtfeuer", "dir": "Leuchtfeuer", "url": "https://shrippen.github.io/leuchtfeuer/"},
   {"id": "resolve-linux-vst", "name": "resolve-linux-vst", "dir": "resolve-vst", "url": "https://shrippen.github.io/resolve-linux-vst/"},
+  {"id": "immich-photo-widget", "name": "Immich Photo Widget", "dir": "immich-photo-widget", "url": "https://shrippen.github.io/immich-photo-widget/"},
   {"id": "kintsugi", "name": "Kintsugi", "dir": "Kintsugi"}
 ]

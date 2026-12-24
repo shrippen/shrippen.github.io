@@ -10830,6 +10830,148 @@
    }
   ]
  },
+ "gallery": {
+  "note": "Immich Photo Widget: the studio's private photos. Each id is a motif that the widget's demo/draw_photos.py draws, never real footage. `people` are ids of `people` and `circle`; `day` counts from the anchor.",
+  "photos": [
+   {
+    "id": "lighthouse",
+    "day": -335,
+    "place": "Graufeld",
+    "people": [
+     "mara",
+     "jonas"
+    ],
+    "favorite": true,
+    "album": "graufeld"
+   },
+   {
+    "id": "harbour",
+    "day": -300,
+    "place": "Hamburg",
+    "people": [
+     "jonas"
+    ],
+    "favorite": false,
+    "album": "hamburg"
+   },
+   {
+    "id": "sailing",
+    "day": -30,
+    "place": "Hamburg",
+    "people": [
+     "theo",
+     "lena"
+    ],
+    "favorite": false,
+    "album": "hamburg"
+   },
+   {
+    "id": "lake",
+    "day": -430,
+    "place": {
+     "de": "Schweiz",
+     "en": "Switzerland"
+    },
+    "people": [
+     "mara",
+     "selin",
+     "theo"
+    ],
+    "favorite": true,
+    "album": "travel"
+   },
+   {
+    "id": "forest",
+    "day": -700,
+    "place": "Hamburg",
+    "people": [],
+    "favorite": false,
+    "album": "hamburg"
+   },
+   {
+    "id": "breakfast",
+    "day": -8,
+    "place": "Hamburg",
+    "people": [
+     "lena",
+     "emi"
+    ],
+    "favorite": false,
+    "album": "hamburg"
+   },
+   {
+    "id": "cabin",
+    "day": -245,
+    "place": {
+     "de": "Norwegen",
+     "en": "Norway"
+    },
+    "people": [
+     "selin",
+     "jonas"
+    ],
+    "favorite": true,
+    "album": "travel"
+   },
+   {
+    "id": "balloons",
+    "day": -125,
+    "place": "Lüneburg",
+    "people": [
+     "emi"
+    ],
+    "favorite": true,
+    "album": "travel"
+   },
+   {
+    "id": "poppies",
+    "day": -95,
+    "place": "Graufeld",
+    "people": [
+     "mara"
+    ],
+    "favorite": false,
+    "album": "graufeld"
+   },
+   {
+    "id": "tent",
+    "day": -395,
+    "place": "Graufeld",
+    "people": [
+     "theo",
+     "selin"
+    ],
+    "favorite": false,
+    "album": "graufeld"
+   }
+  ],
+  "albums": [
+   {
+    "id": "graufeld",
+    "name": {
+     "de": "Sommer in Graufeld",
+     "en": "Summer in Graufeld"
+    },
+    "cover": "lighthouse"
+   },
+   {
+    "id": "travel",
+    "name": {
+     "de": "Reisen",
+     "en": "Travels"
+    },
+    "cover": "lake"
+   },
+   {
+    "id": "hamburg",
+    "name": {
+     "de": "Zuhause in Hamburg",
+     "en": "At home in Hamburg"
+    },
+    "cover": "sailing"
+   }
+  ]
+ },
  "library": {
   "note": "Jellyfin: two streams; plays = a month of evenings (1-3 a day, three more at weekends) and plays per title.",
   "url": "https://jellyfin.demo",

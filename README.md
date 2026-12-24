@@ -13,7 +13,9 @@ This repository is the user site of [shrippen](https://github.com/shrippen) and 
 
 Kante was called *shrippen Design Default* before; file names and URLs keep the old `shrippen` prefix so nothing that links them breaks.
 
-GitHub Pages serves the `docs/` folder (Settings → Pages → `main`, `/docs`). Run `./build.sh` after every change to Kante (after `./build.sh` in `../Kante`) or to `overview/projects.json`, and commit the result in `docs/`.
+GitHub Pages serves the `docs/` folder (Settings → Pages → `main`, `/docs`). Run `./build.sh` after every change to Kante (after `./build.sh` in `../Kante`) or to `overview/projects.json` or `overview/sites.json`, and commit the result in `docs/`. The build needs `../Kante` (or `KANTE_DIR`), `python3` and `pipx`.
+
+`docs/versions.json`, the latest release of every project for their update checks, is built by `overview/tools/build-versions.py` after a release, not by `./build.sh` (see [overview/VERSIONS.md](overview/VERSIONS.md)).
 
 ## File structure
 
@@ -26,13 +28,15 @@ shrippen.github.io/
 │   ├── index.html         ← overview page
 │   ├── icon.svg, icon-mono.svg, social-preview.png
 │   ├── assets/icons/      ← project icons copied by overview/tools/build-overview.py
-│   └── v1/                ← Kante's build, copied from ../Kante/docs/v1 (shrippen.css, shrippen.js, fonts, knust-palette.css)
+│   ├── versions.json      ← latest release of every project (overview/tools/build-versions.py)
+│   └── v1/                ← Kante's build, copied from ../Kante/docs/v1 (shrippen.css, shrippen.js, maps, fonts, knust-palette.css)
 ├── overview/
 │   ├── projects.json      ← projects on the overview page
 │   ├── sites.json         ← all project landing pages (id, name, folder, URL; no URL for a project without a page)
 │   ├── PROJECTS.md        ← landing-page status, checklist for new projects
+│   ├── VERSIONS.md        ← format of versions.json
 │   ├── preview/           ← local preview server and UI, todos.json
-│   └── tools/             ← build-overview.py, make-social.py
+│   └── tools/             ← build-overview.py, build-versions.py, make-social.py
 ├── demo/
 │   ├── world/             ← the demo world (source, one file per topic), world.py builds dist/
 │   ├── lib/, dist/        ← loaders and the built copies for the projects

@@ -51,6 +51,15 @@
       }
     },
     {
+      "id": "immich-photo-widget",
+      "group": "plasma",
+      "page_live": true,
+      "tagline": {
+        "en": "Photos from your own Immich server on the desktop, as a slideshow or one a day.",
+        "de": "Fotos vom eigenen Immich-Server auf dem Desktop, als Diashow oder eins am Tag."
+      }
+    },
+    {
       "id": "kimai-holiday",
       "group": "kimai",
       "page_live": true,

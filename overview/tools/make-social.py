@@ -43,6 +43,7 @@ COPY = {
     "klappe-companion": ("Klappe Companion", "The film set on your phone"),
     "leuchtfeuer": ("Leuchtfeuer", "A smart speaker from any small computer"),
     "resolve-linux-vst": ("resolve-linux-vst", "VST plug-ins, AAC and N-RAW for DaVinci Resolve on Linux"),
+    "immich-photo-widget": ("Immich Photo Widget", "Your Immich photos on the Plasma desktop"),
     "andon": ("Andon", "Self-hosted start page with status and hints"),
     "mitori": ("Mitori", "Aikido exam programmes on every device"),
 }

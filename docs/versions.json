@@ -97,9 +97,9 @@
       "url": "https://github.com/shrippen/Plasmai/releases/tag/v2.8.0"
     },
     "resolve-linux-vst": {
-      "version": "2.1.0",
-      "date": "2026-12-18",
-      "url": "https://github.com/shrippen/resolve-linux-vst/releases/tag/v2.1.0"
+      "version": "2.2.0",
+      "date": "2026-12-29",
+      "url": "https://github.com/shrippen/resolve-linux-vst/releases/tag/v2.2.0"
     }
   }
 }

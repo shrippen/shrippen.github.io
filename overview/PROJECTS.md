@@ -27,6 +27,7 @@ Tracking list: which landing pages follow the shared design. The central stylesh
 | kimai-anfahrten | https://shrippen.github.io/kimai-anfahrten/ | central | New page in `Kimai Anfahrten/docs/index.html` (callout "calculation aid, not tax advice", features, Dawarich, logbook, tax, team showcases with the README screenshots, flow, install, permissions `.table`, FAQ); `page_live` false, the roadmap postpones Pages |
 | Hansei | https://shrippen.github.io/hansei/ | central | Page in `hansei/docs/index.html` (callout "built with AI assistance and still young", demo screenshots `board.webp`, `review.webp`); repo made public and mirrored to GitHub in October 2026 |
 | Leuchtfeuer | https://shrippen.github.io/leuchtfeuer/ | central | Page in `Leuchtfeuer/docs/index.html` (callout on flashing the Invoke, features, devices, demo screenshots `overview.webp`, `settings.webp`) |
+| Kontor | https://shrippen.github.io/Kontor/ | central | Page in `Kontor/docs/index.html` (callout "early version, changes music files, have a backup", features, flow, safety, install in six steps, demo screenshots); GitHub Pages from `main`, `/docs` since 0.1.0 |
 | Kladde | https://shrippen.github.io/Kladde/ | central | Page in `Kladde/docs/index.html` (callout "built with AI assistance, still young, needs your own HealthLog", features, flow, install, demo screenshots of the app); GitHub Pages from `main`, `/docs` since 0.1.0 |
 | Klappe Companion | https://shrippen.github.io/klappe-companion/ | central | Page in `klappe-companion/docs/index.html` (features, flow, install, demo screenshots of the app); GitHub Pages from `main`, `/docs` since 0.1.0 |
 | resolve-linux-vst | https://shrippen.github.io/resolve-linux-vst/ | central | Page in `resolve-vst/docs/index.html` (local folder `resolve-vst`) (callout "independent, relies on Resolve internals, built with AI assistance", features, flow and gaps `.table`, install, FAQ); no own GUI, so no demo mode and no screenshots |
@@ -101,6 +102,7 @@ Releases from before this rule are backfilled from the history and the old notes
 | Knust | 1.5.0 (Gitea/GitHub releases only for 1.5.0) |
 | Kladde | 0.1.0 |
 | Klappe Companion | 0.1.0 |
+| Kontor | 0.1.0 |
 | Kurrent | 0.1.0 |
 | Leuchtfeuer | 1.0.2 (1.0.0 and 1.0.1 never built) |
 | Mitori | 0.1.0 |

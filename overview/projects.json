@@ -105,6 +105,15 @@
       }
     },
     {
+      "id": "kontor",
+      "group": "tools",
+      "page_live": true,
+      "tagline": {
+        "en": "Takes in new music and audiobooks, tags and files them and keeps the collection in order, next to Navidrome.",
+        "de": "Nimmt neue Musik und Hörbücher an, taggt und sortiert sie ein und hält die Sammlung in Ordnung, neben Navidrome."
+      }
+    },
+    {
       "id": "kladde",
       "group": "tools",
       "page_live": true,

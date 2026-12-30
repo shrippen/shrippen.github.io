@@ -55,6 +55,7 @@ Rule: screenshots, the logo (`icon.svg`) with its monochrome twin (`icon-mono.sv
 | kimai-anfahrten | Route to a pin (new, not from Logo Studio) | yes (5 of 6 used: trips, detected trips, logbook, tax report, team; test data) |
 | Hansei | Sheet with cut corner, old and new side by side | yes (2 demo shots: board, review) |
 | Leuchtfeuer | Beacon with rays (`icon.svg`, formerly `logo.svg`) | yes (2 demo shots: overview, settings) |
+| Kontor | Books on a shelf, one leaning (`icon.svg`) | yes (7 demo shots, each in both languages) |
 | Kladde | Notebook with a pulse line (`icon.svg`) | yes (3 of 4 demo shots used: home, history, more) |
 | Klappe Companion | Viewfinder corners around a clapper (`icon.svg`) | yes (3 demo shots: start, take, splat) |
 | resolve-linux-vst | Hook caught in a waveform (`icon.svg`) | no (no own GUI; it adds plug-ins to Resolve) |

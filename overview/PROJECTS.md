@@ -27,6 +27,7 @@ Tracking list: which landing pages follow the shared design. The central stylesh
 | kimai-anfahrten | https://shrippen.github.io/kimai-anfahrten/ | central | New page in `Kimai Anfahrten/docs/index.html` (callout "calculation aid, not tax advice", features, Dawarich, logbook, tax, team showcases with the README screenshots, flow, install, permissions `.table`, FAQ); `page_live` false, the roadmap postpones Pages |
 | Hansei | https://shrippen.github.io/hansei/ | central | Page in `hansei/docs/index.html` (callout "built with AI assistance and still young", demo screenshots `board.webp`, `review.webp`); repo made public and mirrored to GitHub in October 2026 |
 | Leuchtfeuer | https://shrippen.github.io/leuchtfeuer/ | central | Page in `Leuchtfeuer/docs/index.html` (callout on flashing the Invoke, features, devices, demo screenshots `overview.webp`, `settings.webp`) |
+| klang | https://shrippen.github.io/klang/ | central | Page in `klang/docs/index.html` (callout "early preview", modes, install on Arch, demo screenshots in both languages); GitHub Pages from `main`, `/docs` since 0.1.0 |
 | Kontor | https://shrippen.github.io/Kontor/ | central | Page in `Kontor/docs/index.html` (callout "early version, changes music files, have a backup", features, flow, safety, install in six steps, demo screenshots); GitHub Pages from `main`, `/docs` since 0.1.0 |
 | Kladde | https://shrippen.github.io/Kladde/ | central | Page in `Kladde/docs/index.html` (callout "built with AI assistance, still young, needs your own HealthLog", features, flow, install, demo screenshots of the app); GitHub Pages from `main`, `/docs` since 0.1.0 |
 | Klappe Companion | https://shrippen.github.io/klappe-companion/ | central | Page in `klappe-companion/docs/index.html` (features, flow, install, demo screenshots of the app); GitHub Pages from `main`, `/docs` since 0.1.0 |
@@ -55,6 +56,7 @@ Rule: screenshots, the logo (`icon.svg`) with its monochrome twin (`icon-mono.sv
 | kimai-anfahrten | Route to a pin (new, not from Logo Studio) | yes (5 of 6 used: trips, detected trips, logbook, tax report, team; test data) |
 | Hansei | Sheet with cut corner, old and new side by side | yes (2 demo shots: board, review) |
 | Leuchtfeuer | Beacon with rays (`icon.svg`, formerly `logo.svg`) | yes (2 demo shots: overview, settings) |
+| klang | Letter k of level bars (`icon.svg`) | yes (9 demo shots, each in both languages) |
 | Kontor | Books on a shelf, one leaning (`icon.svg`) | yes (7 demo shots, each in both languages) |
 | Kladde | Notebook with a pulse line (`icon.svg`) | yes (3 of 4 demo shots used: home, history, more) |
 | Klappe Companion | Viewfinder corners around a clapper (`icon.svg`) | yes (3 demo shots: start, take, splat) |
@@ -103,6 +105,7 @@ Releases from before this rule are backfilled from the history and the old notes
 | Knust | 1.5.0 (Gitea/GitHub releases only for 1.5.0) |
 | Kladde | 0.1.0 |
 | Klappe Companion | 0.1.0 |
+| klang | 0.1.0 |
 | Kontor | 0.1.0 |
 | Kurrent | 0.1.0 |
 | Leuchtfeuer | 1.0.2 (1.0.0 and 1.0.1 never built) |

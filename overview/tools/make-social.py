@@ -39,6 +39,7 @@ COPY = {
     "kimai-knust": ("Knust", "A Kimai theme in the shrippen design"),
     "kante": ("Kante", "The shrippen design system"),
     "hansei": ("Hansei", "Review every AI edit to your notes"),
+    "klang": ("klang", "Many ways of listening to your Navidrome"),
     "kontor": ("Kontor", "Keeps your music and audiobooks in order"),
     "kladde": ("Kladde", "Your health data in your own HealthLog"),
     "klappe-companion": ("Klappe Companion", "The film set on your phone"),

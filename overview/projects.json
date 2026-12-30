@@ -105,6 +105,15 @@
       }
     },
     {
+      "id": "klang",
+      "group": "tools",
+      "page_live": true,
+      "tagline": {
+        "en": "An experimental music player for Linux on top of Navidrome: every mode is its own idea of listening.",
+        "de": "Ein experimenteller Musikplayer für Linux auf Basis von Navidrome: Jeder Modus ist eine eigene Idee vom Hören."
+      }
+    },
+    {
       "id": "kontor",
       "group": "tools",
       "page_live": true,

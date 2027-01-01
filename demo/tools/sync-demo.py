@@ -34,7 +34,7 @@ TARGETS = {
     "companion-mpris": ("companion/mpris", [("world.js", "demo/world.cjs")]),
     "kader": ("kader", [("world.json", "demo/world.json")]),
     "andon": ("andon", [("world.json", "internal/sources/demoworld/world.json")]),
-    "hansei": ("hansei", [("world.json", "internal/demo/world.json")]),
+    "hansei": ("hansei", [("world.json", "crates/demo/world.json")]),
     "klecks": ("Klecks", [("world.json", "demo/world.json")]),
     "immich-photo-widget": ("immich-photo-widget", [("world.json", "demo/world.json")]),
     "invoke-hack": ("Invoke Hack", [("world.json", "demo/world.json")]),

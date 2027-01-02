@@ -130,6 +130,7 @@ Screenshots are taken once per language.
 | `home.json` | `smart_home`, `pantry`, `kitchen`, `energy`, `weather`, `power`, `esphome` |
 | `web.json` | `sites`, `feeds`, `bookmarks`, `mail`, `calendar`, `news`, `twitch`, `fediverse`, `lemmy` |
 | `media.json` | the score, players, audio and video files, film rolls (`media`), `photos`, `gallery` (the pictures of Immich Photo Widget: motif, day, place, people, albums), `library`, `series`, `listening`, `splats` (Klecks: a room rendered to photos and a clip) |
+| `music.json` | `music`: the studio's music library in Navidrome for klang (albums by invented artists with plays, last played and stars; per track bpm, key, scale, energy, valence, mood words and AudioMuse-style moods; listening hours per album and year). Harbour Lights is Theo's score from `media`, referenced |
 | `health.json` | `health`: Mara's watch (steps, sleep, pulse, resting pulse, mood by day), her readings (weight, blood pressure, body fat), last night's sleep stages, her medication with today's doses, the Android sync status with the app order for sleep and trainings; for Kladde |
 | `dojo.json` | `dojo`: Emi's Aikido and Shinki Toho practice as Mitori shows it (ratings of programme entries, notes, mock exams, passed grades, the course calendar, a course notebook, the planned exam); for Mitori |
 | `story.json` | Graufeld (with `stream`, the night programme as a live production, and `reading`, a live reading with moods for lmix's Moods page), the hidden layer |
@@ -179,6 +180,7 @@ owner on 2026-11-14: Klappe ships the example project that its generator derives
 | Hansei | `demo/start.sh [de\|en] [tui]` (demo build, own vault from `it_docs`, scripted AI) |
 | Kladde | `demo/start.sh [de\|en]` (demo build `-DKLADDE_DEMO=ON`: an in-process HealthLog answers from `health`, signed in as Mara) |
 | Mitori | `demo/start.sh [de\|en] [leinen\|kante\|shinki]` (demo build `-DMITORI_DEMO=ON`: Emi's practice from `dojo`, scratch folders, no videos, the course calendar from a local file) |
+| klang | feature `demo` of `klang-player` (the library of `music` from a synced `demo/world.json`, no servers, rendered audio) |
 | lmix | `demo/start.sh [de\|en]` (engine, lmix-core and the Qt Console with the Sendehaus stream; synthetic pictures) |
 | Klappe | `demo/start.sh [de\|en]` (the app as it is, own settings and cache folders, a copy of the example project generated from `klappe`) |
 | Klappe Companion | `demo/start.sh [de\|en]` (`-DCOMPANION_DEMO=ON`; `crates/demo` writes the data from `set` through the app's session, scratch XDG folders, a phone-sized window; shots in a virtual X server) |

@@ -42,6 +42,7 @@ TARGETS = {
     "kladde": ("Kladde", [("world.json", "demo/world.json")]),
     "mitori": ("mitori-app", [("world.json", "demo/world.json")]),
     "jidoka": ("jidoka", [("world.json", "internal/demo/world.json")]),
+    "klang": ("klang", [("world.json", "demo/world.json")]),
     "klappe": ("klappe", [("world.json", "demo/world.json")]),
     "klappe-companion": ("klappe-companion", [("world.json", "demo/world.json")]),
 }

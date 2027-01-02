@@ -1,0 +1,3148 @@
+{
+  "music": {
+    "note": "Navidrome and AudioMuse-AI of klang's demo: the studio's library. Per track bpm, key, scale, energy and valence (0 dark .. 1 bright), mood and sound words (text search) and AudioMuse-style moods. plays = hours / album length; last_played is a day relative to today (@date-N); history = hours per album and year since 2013, consistent with plays, and with last_played as seen from 2026-11-07 to 2026-12-01 (its years are fixed). Harbour Lights is Theo's score from media.",
+    "albums": [
+      {
+        "id": "elbnebel",
+        "title": "Elbnebel",
+        "artist": "Sunniva Ekhorn",
+        "year": 2019,
+        "genre": "Ambient",
+        "plays": 458,
+        "last_played": "@date-21",
+        "starred": true,
+        "tracks": [
+          {
+            "title": "Morgendunst",
+            "length_s": 246,
+            "bpm": 62,
+            "key": "D",
+            "scale": "major",
+            "energy": 0.12,
+            "valence": 0.55,
+            "words": [
+              "ambient",
+              "soft",
+              "morning",
+              "fog",
+              "pad",
+              "calm"
+            ],
+            "moods": {
+              "danceable": 0.15,
+              "aggressive": 0.06,
+              "happy": 0.27,
+              "party": 0.04,
+              "relaxed": 0.7,
+              "sad": 0.42
+            }
+          },
+          {
+            "title": "Pegelstand",
+            "length_s": 281,
+            "bpm": 58,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.1,
+            "valence": 0.38,
+            "words": [
+              "ambient",
+              "slow",
+              "water",
+              "drone",
+              "calm"
+            ],
+            "moods": {
+              "danceable": 0.14,
+              "aggressive": 0.07,
+              "happy": 0.17,
+              "party": 0.02,
+              "relaxed": 0.65,
+              "sad": 0.58
+            }
+          },
+          {
+            "title": "Sandbank bei Nacht",
+            "length_s": 268,
+            "bpm": 66,
+            "key": "F",
+            "scale": "major",
+            "energy": 0.15,
+            "valence": 0.45,
+            "words": [
+              "ambient",
+              "night",
+              "dark",
+              "slow",
+              "quiet"
+            ],
+            "moods": {
+              "danceable": 0.16,
+              "aggressive": 0.1,
+              "happy": 0.22,
+              "party": 0.04,
+              "relaxed": 0.64,
+              "sad": 0.5
+            }
+          },
+          {
+            "title": "Nebelschicht",
+            "length_s": 199,
+            "bpm": 60,
+            "key": "E",
+            "scale": "minor",
+            "energy": 0.18,
+            "valence": 0.3,
+            "words": [
+              "ambient",
+              "fog",
+              "cold",
+              "texture",
+              "dark"
+            ],
+            "moods": {
+              "danceable": 0.16,
+              "aggressive": 0.15,
+              "happy": 0.14,
+              "party": 0.03,
+              "relaxed": 0.56,
+              "sad": 0.62
+            }
+          },
+          {
+            "title": "Stille Fahrrinne",
+            "length_s": 233,
+            "bpm": 64,
+            "key": "C",
+            "scale": "major",
+            "energy": 0.11,
+            "valence": 0.6,
+            "words": [
+              "ambient",
+              "peaceful",
+              "harbour",
+              "slow",
+              "warm"
+            ],
+            "moods": {
+              "danceable": 0.15,
+              "aggressive": 0.05,
+              "happy": 0.3,
+              "party": 0.04,
+              "relaxed": 0.73,
+              "sad": 0.37
+            }
+          }
+        ]
+      },
+      {
+        "id": "last-ferry",
+        "title": "Last Ferry to Finkenwerder",
+        "artist": "The Hendrik Mohr Quartet",
+        "year": 1998,
+        "genre": "Jazz",
+        "plays": 610,
+        "last_played": "@date-90",
+        "starred": true,
+        "tracks": [
+          {
+            "title": "Last Ferry",
+            "length_s": 287,
+            "bpm": 92,
+            "key": "F",
+            "scale": "major",
+            "energy": 0.45,
+            "valence": 0.55,
+            "words": [
+              "jazz",
+              "saxophone",
+              "night",
+              "ferry",
+              "smoky"
+            ],
+            "moods": {
+              "danceable": 0.28,
+              "aggressive": 0.24,
+              "happy": 0.35,
+              "party": 0.15,
+              "relaxed": 0.44,
+              "sad": 0.33
+            }
+          },
+          {
+            "title": "Smoke on the Quai",
+            "length_s": 263,
+            "bpm": 72,
+            "key": "D",
+            "scale": "minor",
+            "energy": 0.32,
+            "valence": 0.35,
+            "words": [
+              "jazz",
+              "slow",
+              "smoky",
+              "night",
+              "trumpet",
+              "melancholic"
+            ],
+            "moods": {
+              "danceable": 0.22,
+              "aggressive": 0.25,
+              "happy": 0.19,
+              "party": 0.07,
+              "relaxed": 0.48,
+              "sad": 0.53
+            }
+          },
+          {
+            "title": "Blue Hour Waltz",
+            "length_s": 241,
+            "bpm": 138,
+            "key": "G",
+            "scale": "major",
+            "energy": 0.38,
+            "valence": 0.62,
+            "words": [
+              "jazz",
+              "waltz",
+              "piano",
+              "evening",
+              "warm"
+            ],
+            "moods": {
+              "danceable": 0.39,
+              "aggressive": 0.17,
+              "happy": 0.39,
+              "party": 0.26,
+              "relaxed": 0.51,
+              "sad": 0.29
+            }
+          },
+          {
+            "title": "Kai 7",
+            "length_s": 208,
+            "bpm": 148,
+            "key": "A#",
+            "scale": "minor",
+            "energy": 0.62,
+            "valence": 0.5,
+            "words": [
+              "jazz",
+              "upbeat",
+              "swing",
+              "double-bass",
+              "drums"
+            ],
+            "moods": {
+              "danceable": 0.35,
+              "aggressive": 0.37,
+              "happy": 0.35,
+              "party": 0.19,
+              "relaxed": 0.29,
+              "sad": 0.31
+            }
+          },
+          {
+            "title": "Late Set",
+            "length_s": 295,
+            "bpm": 66,
+            "key": "E",
+            "scale": "minor",
+            "energy": 0.28,
+            "valence": 0.4,
+            "words": [
+              "jazz",
+              "ballad",
+              "late",
+              "night",
+              "saxophone",
+              "slow"
+            ],
+            "moods": {
+              "danceable": 0.21,
+              "aggressive": 0.2,
+              "happy": 0.21,
+              "party": 0.07,
+              "relaxed": 0.53,
+              "sad": 0.5
+            }
+          }
+        ]
+      },
+      {
+        "id": "containerhafen",
+        "title": "Containerhafen",
+        "artist": "Rasmus Kolb",
+        "year": 2022,
+        "genre": "Techno",
+        "plays": 171,
+        "last_played": "@date-4",
+        "starred": false,
+        "tracks": [
+          {
+            "title": "Kran 14",
+            "length_s": 287,
+            "bpm": 132,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.82,
+            "valence": 0.3,
+            "words": [
+              "techno",
+              "driving",
+              "dark",
+              "industrial",
+              "hypnotic"
+            ],
+            "moods": {
+              "danceable": 0.63,
+              "aggressive": 0.69,
+              "happy": 0.21,
+              "party": 0.27,
+              "relaxed": 0.12,
+              "sad": 0.36
+            }
+          },
+          {
+            "title": "Stahl und Salz",
+            "length_s": 276,
+            "bpm": 134,
+            "key": "F",
+            "scale": "minor",
+            "energy": 0.88,
+            "valence": 0.22,
+            "words": [
+              "techno",
+              "hard",
+              "industrial",
+              "relentless",
+              "dark"
+            ],
+            "moods": {
+              "danceable": 0.64,
+              "aggressive": 0.82,
+              "happy": 0.15,
+              "party": 0.21,
+              "relaxed": 0.08,
+              "sad": 0.37
+            }
+          },
+          {
+            "title": "Nachtschicht",
+            "length_s": 261,
+            "bpm": 130,
+            "key": "D",
+            "scale": "minor",
+            "energy": 0.78,
+            "valence": 0.34,
+            "words": [
+              "techno",
+              "night",
+              "driving",
+              "warehouse"
+            ],
+            "moods": {
+              "danceable": 0.62,
+              "aggressive": 0.62,
+              "happy": 0.24,
+              "party": 0.29,
+              "relaxed": 0.15,
+              "sad": 0.35
+            }
+          },
+          {
+            "title": "Schleuse",
+            "length_s": 243,
+            "bpm": 128,
+            "key": "G",
+            "scale": "minor",
+            "energy": 0.7,
+            "valence": 0.4,
+            "words": [
+              "techno",
+              "rolling",
+              "water",
+              "groove"
+            ],
+            "moods": {
+              "danceable": 0.58,
+              "aggressive": 0.5,
+              "happy": 0.28,
+              "party": 0.31,
+              "relaxed": 0.22,
+              "sad": 0.35
+            }
+          },
+          {
+            "title": "Hallendecke",
+            "length_s": 298,
+            "bpm": 126,
+            "key": "C",
+            "scale": "minor",
+            "energy": 0.66,
+            "valence": 0.45,
+            "words": [
+              "techno",
+              "hypnotic",
+              "echo",
+              "warehouse"
+            ],
+            "moods": {
+              "danceable": 0.56,
+              "aggressive": 0.44,
+              "happy": 0.32,
+              "party": 0.33,
+              "relaxed": 0.26,
+              "sad": 0.33
+            }
+          }
+        ]
+      },
+      {
+        "id": "lieder-deich",
+        "title": "Lieder vom Deich",
+        "artist": "Wiebke Thoms",
+        "year": 2015,
+        "genre": "Folk",
+        "plays": 184,
+        "last_played": "@date-200",
+        "starred": false,
+        "tracks": [
+          {
+            "title": "Deichgraf",
+            "length_s": 212,
+            "bpm": 96,
+            "key": "G",
+            "scale": "major",
+            "energy": 0.38,
+            "valence": 0.58,
+            "words": [
+              "folk",
+              "acoustic",
+              "guitar",
+              "storytelling",
+              "warm"
+            ],
+            "moods": {
+              "danceable": 0.38,
+              "aggressive": 0.19,
+              "happy": 0.36,
+              "party": 0.24,
+              "relaxed": 0.5,
+              "sad": 0.32
+            }
+          },
+          {
+            "title": "Sturmflut-Wiegenlied",
+            "length_s": 234,
+            "bpm": 68,
+            "key": "D",
+            "scale": "minor",
+            "energy": 0.2,
+            "valence": 0.35,
+            "words": [
+              "folk",
+              "lullaby",
+              "gentle",
+              "sad",
+              "guitar",
+              "night"
+            ],
+            "moods": {
+              "danceable": 0.17,
+              "aggressive": 0.16,
+              "happy": 0.17,
+              "party": 0.04,
+              "relaxed": 0.57,
+              "sad": 0.57
+            }
+          },
+          {
+            "title": "Der Fährmann",
+            "length_s": 189,
+            "bpm": 104,
+            "key": "A",
+            "scale": "major",
+            "energy": 0.42,
+            "valence": 0.55,
+            "words": [
+              "folk",
+              "fiddle",
+              "harbour",
+              "ballad"
+            ],
+            "moods": {
+              "danceable": 0.41,
+              "aggressive": 0.23,
+              "happy": 0.35,
+              "party": 0.25,
+              "relaxed": 0.46,
+              "sad": 0.34
+            }
+          },
+          {
+            "title": "Hinterm Siel",
+            "length_s": 226,
+            "bpm": 84,
+            "key": "E",
+            "scale": "minor",
+            "energy": 0.3,
+            "valence": 0.42,
+            "words": [
+              "folk",
+              "melancholic",
+              "acoustic",
+              "wind",
+              "coast"
+            ],
+            "moods": {
+              "danceable": 0.21,
+              "aggressive": 0.21,
+              "happy": 0.23,
+              "party": 0.08,
+              "relaxed": 0.52,
+              "sad": 0.48
+            }
+          },
+          {
+            "title": "Heimweg im Regen",
+            "length_s": 251,
+            "bpm": 76,
+            "key": "C",
+            "scale": "major",
+            "energy": 0.26,
+            "valence": 0.5,
+            "words": [
+              "folk",
+              "rain",
+              "gentle",
+              "evening",
+              "walk"
+            ],
+            "moods": {
+              "danceable": 0.2,
+              "aggressive": 0.16,
+              "happy": 0.27,
+              "party": 0.08,
+              "relaxed": 0.57,
+              "sad": 0.42
+            }
+          }
+        ]
+      },
+      {
+        "id": "quais-nuit",
+        "title": "Les quais de nuit",
+        "artist": "Odile Marchetti",
+        "year": 1982,
+        "genre": "Chanson",
+        "plays": 232,
+        "last_played": "@date-310",
+        "starred": false,
+        "tracks": [
+          {
+            "title": "Les quais de nuit",
+            "length_s": 218,
+            "bpm": 80,
+            "key": "D",
+            "scale": "minor",
+            "energy": 0.34,
+            "valence": 0.36,
+            "words": [
+              "chanson",
+              "french",
+              "night",
+              "accordion",
+              "melancholic"
+            ],
+            "moods": {
+              "danceable": 0.23,
+              "aggressive": 0.26,
+              "happy": 0.2,
+              "party": 0.07,
+              "relaxed": 0.47,
+              "sad": 0.51
+            }
+          },
+          {
+            "title": "Brume sur le port",
+            "length_s": 197,
+            "bpm": 72,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.28,
+            "valence": 0.32,
+            "words": [
+              "chanson",
+              "fog",
+              "harbour",
+              "slow",
+              "sad",
+              "voice"
+            ],
+            "moods": {
+              "danceable": 0.2,
+              "aggressive": 0.23,
+              "happy": 0.16,
+              "party": 0.05,
+              "relaxed": 0.5,
+              "sad": 0.57
+            }
+          },
+          {
+            "title": "Ma dernière cigarette",
+            "length_s": 172,
+            "bpm": 96,
+            "key": "F",
+            "scale": "major",
+            "energy": 0.4,
+            "valence": 0.48,
+            "words": [
+              "chanson",
+              "smoky",
+              "bittersweet",
+              "piano"
+            ],
+            "moods": {
+              "danceable": 0.39,
+              "aggressive": 0.25,
+              "happy": 0.29,
+              "party": 0.21,
+              "relaxed": 0.46,
+              "sad": 0.4
+            }
+          },
+          {
+            "title": "Valse des phares",
+            "length_s": 204,
+            "bpm": 144,
+            "key": "G",
+            "scale": "major",
+            "energy": 0.44,
+            "valence": 0.65,
+            "words": [
+              "chanson",
+              "waltz",
+              "accordion",
+              "lighthouse",
+              "romantic"
+            ],
+            "moods": {
+              "danceable": 0.29,
+              "aggressive": 0.18,
+              "happy": 0.43,
+              "party": 0.17,
+              "relaxed": 0.47,
+              "sad": 0.26
+            }
+          },
+          {
+            "title": "Rue des Mouettes",
+            "length_s": 185,
+            "bpm": 108,
+            "key": "C",
+            "scale": "major",
+            "energy": 0.46,
+            "valence": 0.7,
+            "words": [
+              "chanson",
+              "light",
+              "cheerful",
+              "street",
+              "seagulls"
+            ],
+            "moods": {
+              "danceable": 0.46,
+              "aggressive": 0.17,
+              "happy": 0.48,
+              "party": 0.35,
+              "relaxed": 0.47,
+              "sad": 0.22
+            }
+          }
+        ]
+      },
+      {
+        "id": "lichtverschmutzung",
+        "title": "Lichtverschmutzung",
+        "artist": "Kolkrabe Signal",
+        "year": 2017,
+        "genre": "Post-Rock",
+        "plays": 568,
+        "last_played": "@date-12",
+        "starred": true,
+        "tracks": [
+          {
+            "title": "Erste Welle",
+            "length_s": 287,
+            "bpm": 98,
+            "key": "E",
+            "scale": "minor",
+            "energy": 0.55,
+            "valence": 0.35,
+            "words": [
+              "post-rock",
+              "guitars",
+              "building",
+              "tremolo",
+              "cinematic"
+            ],
+            "moods": {
+              "danceable": 0.47,
+              "aggressive": 0.43,
+              "happy": 0.22,
+              "party": 0.21,
+              "relaxed": 0.32,
+              "sad": 0.44
+            }
+          },
+          {
+            "title": "Leuchtturm im Smog",
+            "length_s": 299,
+            "bpm": 110,
+            "key": "B",
+            "scale": "minor",
+            "energy": 0.68,
+            "valence": 0.4,
+            "words": [
+              "post-rock",
+              "crescendo",
+              "guitars",
+              "epic",
+              "dark"
+            ],
+            "moods": {
+              "danceable": 0.57,
+              "aggressive": 0.49,
+              "happy": 0.28,
+              "party": 0.3,
+              "relaxed": 0.23,
+              "sad": 0.36
+            }
+          },
+          {
+            "title": "Funkstille",
+            "length_s": 181,
+            "bpm": 84,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.3,
+            "valence": 0.28,
+            "words": [
+              "post-rock",
+              "quiet",
+              "sparse",
+              "delay",
+              "night"
+            ],
+            "moods": {
+              "danceable": 0.21,
+              "aggressive": 0.26,
+              "happy": 0.14,
+              "party": 0.05,
+              "relaxed": 0.47,
+              "sad": 0.59
+            }
+          },
+          {
+            "title": "Zwischen den Kränen",
+            "length_s": 278,
+            "bpm": 120,
+            "key": "D",
+            "scale": "major",
+            "energy": 0.72,
+            "valence": 0.52,
+            "words": [
+              "post-rock",
+              "driving",
+              "drums",
+              "soaring",
+              "harbour"
+            ],
+            "moods": {
+              "danceable": 0.62,
+              "aggressive": 0.41,
+              "happy": 0.39,
+              "party": 0.41,
+              "relaxed": 0.22,
+              "sad": 0.27
+            }
+          },
+          {
+            "title": "Morgengrauen 5:40",
+            "length_s": 296,
+            "bpm": 92,
+            "key": "G",
+            "scale": "major",
+            "energy": 0.6,
+            "valence": 0.62,
+            "words": [
+              "post-rock",
+              "dawn",
+              "hopeful",
+              "swelling",
+              "guitars"
+            ],
+            "moods": {
+              "danceable": 0.35,
+              "aggressive": 0.27,
+              "happy": 0.45,
+              "party": 0.23,
+              "relaxed": 0.33,
+              "sad": 0.24
+            }
+          }
+        ]
+      },
+      {
+        "id": "empty-flat",
+        "title": "Nocturnes for an Empty Flat",
+        "artist": "Ines Valtonen",
+        "year": 2021,
+        "genre": "Piano",
+        "plays": 508,
+        "last_played": "@date-2",
+        "starred": true,
+        "tracks": [
+          {
+            "title": "Late Kettle",
+            "length_s": 168,
+            "bpm": 62,
+            "key": "F",
+            "scale": "major",
+            "energy": 0.14,
+            "valence": 0.52,
+            "words": [
+              "piano",
+              "slow",
+              "night",
+              "quiet",
+              "intimate",
+              "warm"
+            ],
+            "moods": {
+              "danceable": 0.16,
+              "aggressive": 0.08,
+              "happy": 0.26,
+              "party": 0.04,
+              "relaxed": 0.67,
+              "sad": 0.44
+            }
+          },
+          {
+            "title": "Rain on Zinc",
+            "length_s": 202,
+            "bpm": 56,
+            "key": "C",
+            "scale": "minor",
+            "energy": 0.12,
+            "valence": 0.3,
+            "words": [
+              "piano",
+              "rain",
+              "slow",
+              "melancholic",
+              "night",
+              "soft"
+            ],
+            "moods": {
+              "danceable": 0.14,
+              "aggressive": 0.1,
+              "happy": 0.13,
+              "party": 0.02,
+              "relaxed": 0.6,
+              "sad": 0.65
+            }
+          },
+          {
+            "title": "Neighbours' Stairs",
+            "length_s": 149,
+            "bpm": 70,
+            "key": "G",
+            "scale": "major",
+            "energy": 0.18,
+            "valence": 0.48,
+            "words": [
+              "piano",
+              "gentle",
+              "curious",
+              "light",
+              "evening"
+            ],
+            "moods": {
+              "danceable": 0.17,
+              "aggressive": 0.11,
+              "happy": 0.24,
+              "party": 0.05,
+              "relaxed": 0.63,
+              "sad": 0.46
+            }
+          },
+          {
+            "title": "Half Past Two",
+            "length_s": 231,
+            "bpm": 52,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.1,
+            "valence": 0.25,
+            "words": [
+              "piano",
+              "insomnia",
+              "night",
+              "slow",
+              "sad",
+              "sparse"
+            ],
+            "moods": {
+              "danceable": 0.13,
+              "aggressive": 0.09,
+              "happy": 0.1,
+              "party": 0.02,
+              "relaxed": 0.6,
+              "sad": 0.7
+            }
+          },
+          {
+            "title": "Open Window, November",
+            "length_s": 187,
+            "bpm": 60,
+            "key": "D",
+            "scale": "major",
+            "energy": 0.16,
+            "valence": 0.58,
+            "words": [
+              "piano",
+              "autumn",
+              "calm",
+              "reflective",
+              "soft"
+            ],
+            "moods": {
+              "danceable": 0.17,
+              "aggressive": 0.08,
+              "happy": 0.3,
+              "party": 0.06,
+              "relaxed": 0.68,
+              "sad": 0.38
+            }
+          }
+        ]
+      },
+      {
+        "id": "vollidioten",
+        "title": "Vollidioten am Kai",
+        "artist": "Die Rostigen Anker",
+        "year": 1981,
+        "genre": "Punk",
+        "plays": 194,
+        "last_played": "@date-150",
+        "starred": false,
+        "tracks": [
+          {
+            "title": "Kein Bock auf Schicht",
+            "length_s": 124,
+            "bpm": 182,
+            "key": "E",
+            "scale": "major",
+            "energy": 0.95,
+            "valence": 0.55,
+            "words": [
+              "punk",
+              "fast",
+              "loud",
+              "shouting",
+              "angry",
+              "raw"
+            ],
+            "moods": {
+              "danceable": 0.49,
+              "aggressive": 0.75,
+              "happy": 0.48,
+              "party": 0.32,
+              "relaxed": 0.04,
+              "sad": 0.19
+            }
+          },
+          {
+            "title": "Hafenstraße 1",
+            "length_s": 141,
+            "bpm": 176,
+            "key": "A",
+            "scale": "major",
+            "energy": 0.93,
+            "valence": 0.5,
+            "words": [
+              "punk",
+              "raw",
+              "anthem",
+              "loud",
+              "guitars",
+              "shouting"
+            ],
+            "moods": {
+              "danceable": 0.47,
+              "aggressive": 0.79,
+              "happy": 0.42,
+              "party": 0.28,
+              "relaxed": 0.05,
+              "sad": 0.22
+            }
+          },
+          {
+            "title": "Möwenschiss",
+            "length_s": 128,
+            "bpm": 196,
+            "key": "D",
+            "scale": "major",
+            "energy": 0.97,
+            "valence": 0.62,
+            "words": [
+              "punk",
+              "fast",
+              "funny",
+              "chaotic",
+              "loud"
+            ],
+            "moods": {
+              "danceable": 0.51,
+              "aggressive": 0.68,
+              "happy": 0.56,
+              "party": 0.36,
+              "relaxed": 0.02,
+              "sad": 0.16
+            }
+          },
+          {
+            "title": "Bier um Vier",
+            "length_s": 152,
+            "bpm": 168,
+            "key": "E",
+            "scale": "major",
+            "energy": 0.9,
+            "valence": 0.7,
+            "words": [
+              "punk",
+              "party",
+              "beer",
+              "fast",
+              "singalong"
+            ],
+            "moods": {
+              "danceable": 0.49,
+              "aggressive": 0.55,
+              "happy": 0.62,
+              "party": 0.38,
+              "relaxed": 0.09,
+              "sad": 0.14
+            }
+          },
+          {
+            "title": "Nebelwarnung",
+            "length_s": 165,
+            "bpm": 158,
+            "key": "B",
+            "scale": "minor",
+            "energy": 0.88,
+            "valence": 0.3,
+            "words": [
+              "punk",
+              "dark",
+              "angry",
+              "fog",
+              "warning",
+              "grim"
+            ],
+            "moods": {
+              "danceable": 0.41,
+              "aggressive": 0.96,
+              "happy": 0.22,
+              "party": 0.16,
+              "relaxed": 0.08,
+              "sad": 0.33
+            }
+          }
+        ]
+      },
+      {
+        "id": "deep-water",
+        "title": "Deep Water Sessions",
+        "artist": "Nils Okonkwo",
+        "year": 2023,
+        "genre": "House",
+        "plays": 202,
+        "last_played": "@date-9",
+        "starred": false,
+        "tracks": [
+          {
+            "title": "Friday, Elbe",
+            "length_s": 281,
+            "bpm": 122,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.68,
+            "valence": 0.66,
+            "words": [
+              "house",
+              "groovy",
+              "warm",
+              "bass",
+              "club",
+              "night"
+            ],
+            "moods": {
+              "danceable": 0.63,
+              "aggressive": 0.28,
+              "happy": 0.51,
+              "party": 0.49,
+              "relaxed": 0.27,
+              "sad": 0.2
+            }
+          },
+          {
+            "title": "Soft Lights",
+            "length_s": 263,
+            "bpm": 120,
+            "key": "D",
+            "scale": "minor",
+            "energy": 0.6,
+            "valence": 0.7,
+            "words": [
+              "house",
+              "deep",
+              "smooth",
+              "soft",
+              "chords"
+            ],
+            "moods": {
+              "danceable": 0.58,
+              "aggressive": 0.22,
+              "happy": 0.52,
+              "party": 0.46,
+              "relaxed": 0.35,
+              "sad": 0.19
+            }
+          },
+          {
+            "title": "Fähre um Zwei",
+            "length_s": 291,
+            "bpm": 124,
+            "key": "G",
+            "scale": "minor",
+            "energy": 0.72,
+            "valence": 0.62,
+            "words": [
+              "house",
+              "night",
+              "groove",
+              "percussive",
+              "club"
+            ],
+            "moods": {
+              "danceable": 0.65,
+              "aggressive": 0.33,
+              "happy": 0.48,
+              "party": 0.49,
+              "relaxed": 0.23,
+              "sad": 0.22
+            }
+          },
+          {
+            "title": "Warm Container",
+            "length_s": 247,
+            "bpm": 118,
+            "key": "C",
+            "scale": "major",
+            "energy": 0.58,
+            "valence": 0.75,
+            "words": [
+              "house",
+              "warm",
+              "uplifting",
+              "summer",
+              "vocals",
+              "chopped"
+            ],
+            "moods": {
+              "danceable": 0.57,
+              "aggressive": 0.17,
+              "happy": 0.56,
+              "party": 0.48,
+              "relaxed": 0.37,
+              "sad": 0.16
+            }
+          },
+          {
+            "title": "After the Last Train",
+            "length_s": 299,
+            "bpm": 121,
+            "key": "F",
+            "scale": "minor",
+            "energy": 0.64,
+            "valence": 0.55,
+            "words": [
+              "house",
+              "late",
+              "night",
+              "hypnotic",
+              "deep"
+            ],
+            "moods": {
+              "danceable": 0.57,
+              "aggressive": 0.35,
+              "happy": 0.4,
+              "party": 0.39,
+              "relaxed": 0.29,
+              "sad": 0.28
+            }
+          }
+        ]
+      },
+      {
+        "id": "harbour-highlife",
+        "title": "Harbour Highlife",
+        "artist": "Tunde Baptiste & Lagos Lantern",
+        "year": 2014,
+        "genre": "Afrobeat",
+        "plays": 327,
+        "last_played": "@date-45",
+        "starred": true,
+        "tracks": [
+          {
+            "title": "Midnight Market",
+            "length_s": 287,
+            "bpm": 112,
+            "key": "G",
+            "scale": "major",
+            "energy": 0.78,
+            "valence": 0.82,
+            "words": [
+              "afrobeat",
+              "horns",
+              "percussion",
+              "danceable",
+              "bright",
+              "groove"
+            ],
+            "moods": {
+              "danceable": 0.75,
+              "aggressive": 0.17,
+              "happy": 0.7,
+              "party": 0.7,
+              "relaxed": 0.2,
+              "sad": 0.1
+            }
+          },
+          {
+            "title": "Boat Boy",
+            "length_s": 252,
+            "bpm": 118,
+            "key": "D",
+            "scale": "major",
+            "energy": 0.8,
+            "valence": 0.85,
+            "words": [
+              "afrobeat",
+              "guitar",
+              "horns",
+              "party",
+              "upbeat"
+            ],
+            "moods": {
+              "danceable": 0.78,
+              "aggressive": 0.14,
+              "happy": 0.74,
+              "party": 0.75,
+              "relaxed": 0.19,
+              "sad": 0.08
+            }
+          },
+          {
+            "title": "No Fog Dey Hold Me",
+            "length_s": 296,
+            "bpm": 108,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.74,
+            "valence": 0.7,
+            "words": [
+              "afrobeat",
+              "groove",
+              "polyrhythm",
+              "brass",
+              "hypnotic"
+            ],
+            "moods": {
+              "danceable": 0.69,
+              "aggressive": 0.27,
+              "happy": 0.57,
+              "party": 0.57,
+              "relaxed": 0.22,
+              "sad": 0.17
+            }
+          },
+          {
+            "title": "Palm Wine Ferry",
+            "length_s": 219,
+            "bpm": 100,
+            "key": "C",
+            "scale": "major",
+            "energy": 0.62,
+            "valence": 0.8,
+            "words": [
+              "highlife",
+              "guitar",
+              "sunny",
+              "relaxed",
+              "groove"
+            ],
+            "moods": {
+              "danceable": 0.61,
+              "aggressive": 0.15,
+              "happy": 0.62,
+              "party": 0.55,
+              "relaxed": 0.35,
+              "sad": 0.13
+            }
+          },
+          {
+            "title": "Wahala Dance",
+            "length_s": 238,
+            "bpm": 124,
+            "key": "E",
+            "scale": "minor",
+            "energy": 0.88,
+            "valence": 0.78,
+            "words": [
+              "afrobeat",
+              "dance",
+              "drums",
+              "brass",
+              "energetic"
+            ],
+            "moods": {
+              "danceable": 0.82,
+              "aggressive": 0.23,
+              "happy": 0.7,
+              "party": 0.76,
+              "relaxed": 0.11,
+              "sad": 0.1
+            }
+          }
+        ]
+      },
+      {
+        "id": "schaufenster",
+        "title": "Tanz im Schaufenster",
+        "artist": "Kioskgewitter",
+        "year": 1984,
+        "genre": "Synthpop",
+        "plays": 199,
+        "last_played": "@date-120",
+        "starred": false,
+        "tracks": [
+          {
+            "title": "Neonregen",
+            "length_s": 231,
+            "bpm": 118,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.7,
+            "valence": 0.55,
+            "words": [
+              "synthpop",
+              "neon",
+              "rain",
+              "retro",
+              "drum-machine",
+              "night"
+            ],
+            "moods": {
+              "danceable": 0.62,
+              "aggressive": 0.38,
+              "happy": 0.41,
+              "party": 0.42,
+              "relaxed": 0.24,
+              "sad": 0.26
+            }
+          },
+          {
+            "title": "Telefon um Mitternacht",
+            "length_s": 243,
+            "bpm": 124,
+            "key": "E",
+            "scale": "minor",
+            "energy": 0.76,
+            "valence": 0.48,
+            "words": [
+              "synthpop",
+              "retro",
+              "robotic",
+              "vocoder",
+              "midnight"
+            ],
+            "moods": {
+              "danceable": 0.64,
+              "aggressive": 0.47,
+              "happy": 0.36,
+              "party": 0.4,
+              "relaxed": 0.18,
+              "sad": 0.28
+            }
+          },
+          {
+            "title": "Chrom und Glas",
+            "length_s": 208,
+            "bpm": 112,
+            "key": "C",
+            "scale": "major",
+            "energy": 0.66,
+            "valence": 0.72,
+            "words": [
+              "synthpop",
+              "shiny",
+              "retro",
+              "bright",
+              "dance"
+            ],
+            "moods": {
+              "danceable": 0.63,
+              "aggressive": 0.22,
+              "happy": 0.56,
+              "party": 0.52,
+              "relaxed": 0.3,
+              "sad": 0.17
+            }
+          },
+          {
+            "title": "Kein Zurück",
+            "length_s": 219,
+            "bpm": 128,
+            "key": "B",
+            "scale": "minor",
+            "energy": 0.8,
+            "valence": 0.4,
+            "words": [
+              "synthpop",
+              "urgent",
+              "dark",
+              "pulse",
+              "80s"
+            ],
+            "moods": {
+              "danceable": 0.65,
+              "aggressive": 0.58,
+              "happy": 0.3,
+              "party": 0.35,
+              "relaxed": 0.15,
+              "sad": 0.31
+            }
+          },
+          {
+            "title": "Cassettenherz",
+            "length_s": 254,
+            "bpm": 100,
+            "key": "G",
+            "scale": "major",
+            "energy": 0.55,
+            "valence": 0.68,
+            "words": [
+              "synthpop",
+              "nostalgic",
+              "tape",
+              "warm",
+              "melodic"
+            ],
+            "moods": {
+              "danceable": 0.53,
+              "aggressive": 0.21,
+              "happy": 0.49,
+              "party": 0.41,
+              "relaxed": 0.39,
+              "sad": 0.21
+            }
+          }
+        ]
+      },
+      {
+        "id": "nebelhorn-studies",
+        "title": "Nebelhorn Studies",
+        "artist": "Gerrit Aalbers",
+        "year": 2020,
+        "genre": "Drone",
+        "plays": 103,
+        "last_played": "@date-33",
+        "starred": false,
+        "tracks": [
+          {
+            "title": "Hull Resonance",
+            "length_s": 293,
+            "bpm": 48,
+            "key": "C",
+            "scale": "minor",
+            "energy": 0.08,
+            "valence": 0.22,
+            "words": [
+              "drone",
+              "dark",
+              "low",
+              "hum",
+              "vessel",
+              "hull"
+            ],
+            "moods": {
+              "danceable": 0.13,
+              "aggressive": 0.07,
+              "happy": 0.09,
+              "party": 0.01,
+              "relaxed": 0.6,
+              "sad": 0.74
+            }
+          },
+          {
+            "title": "Buoy Bell",
+            "length_s": 224,
+            "bpm": 52,
+            "key": "G",
+            "scale": "minor",
+            "energy": 0.07,
+            "valence": 0.3,
+            "words": [
+              "drone",
+              "bell",
+              "distant",
+              "metallic",
+              "slow"
+            ],
+            "moods": {
+              "danceable": 0.12,
+              "aggressive": 0.06,
+              "happy": 0.13,
+              "party": 0.01,
+              "relaxed": 0.64,
+              "sad": 0.67
+            }
+          },
+          {
+            "title": "Low C, Held",
+            "length_s": 300,
+            "bpm": 40,
+            "key": "C",
+            "scale": "minor",
+            "energy": 0.09,
+            "valence": 0.18,
+            "words": [
+              "drone",
+              "sustained",
+              "bass",
+              "heavy",
+              "minimal"
+            ],
+            "moods": {
+              "danceable": 0.13,
+              "aggressive": 0.09,
+              "happy": 0.07,
+              "party": 0.01,
+              "relaxed": 0.57,
+              "sad": 0.78
+            }
+          },
+          {
+            "title": "03:13",
+            "length_s": 193,
+            "bpm": 44,
+            "key": "F",
+            "scale": "minor",
+            "energy": 0.06,
+            "valence": 0.15,
+            "words": [
+              "drone",
+              "eerie",
+              "quiet",
+              "sparse",
+              "night"
+            ],
+            "moods": {
+              "danceable": 0.12,
+              "aggressive": 0.06,
+              "happy": 0.05,
+              "party": 0.01,
+              "relaxed": 0.58,
+              "sad": 0.82
+            }
+          },
+          {
+            "title": "Slack Water",
+            "length_s": 260,
+            "bpm": 46,
+            "key": "D",
+            "scale": "minor",
+            "energy": 0.05,
+            "valence": 0.35,
+            "words": [
+              "drone",
+              "still",
+              "calm",
+              "water",
+              "ambient"
+            ],
+            "moods": {
+              "danceable": 0.12,
+              "aggressive": 0.04,
+              "happy": 0.15,
+              "party": 0.01,
+              "relaxed": 0.67,
+              "sad": 0.63
+            }
+          }
+        ]
+      },
+      {
+        "id": "dashboard-dust",
+        "title": "Dust on the Dashboard",
+        "artist": "Lyle Harrow",
+        "year": 2009,
+        "genre": "Americana",
+        "plays": 300,
+        "last_played": "@date-520",
+        "starred": false,
+        "tracks": [
+          {
+            "title": "Highway 41 Rain",
+            "length_s": 231,
+            "bpm": 88,
+            "key": "G",
+            "scale": "major",
+            "energy": 0.48,
+            "valence": 0.5,
+            "words": [
+              "americana",
+              "road",
+              "rain",
+              "slide-guitar",
+              "steady"
+            ],
+            "moods": {
+              "danceable": 0.29,
+              "aggressive": 0.29,
+              "happy": 0.32,
+              "party": 0.15,
+              "relaxed": 0.4,
+              "sad": 0.36
+            }
+          },
+          {
+            "title": "Coffee at Four",
+            "length_s": 196,
+            "bpm": 104,
+            "key": "D",
+            "scale": "major",
+            "energy": 0.52,
+            "valence": 0.66,
+            "words": [
+              "americana",
+              "acoustic",
+              "upbeat",
+              "morning",
+              "harmonica"
+            ],
+            "moods": {
+              "danceable": 0.5,
+              "aggressive": 0.21,
+              "happy": 0.46,
+              "party": 0.38,
+              "relaxed": 0.41,
+              "sad": 0.23
+            }
+          },
+          {
+            "title": "Ghost of a Pickup",
+            "length_s": 247,
+            "bpm": 72,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.34,
+            "valence": 0.3,
+            "words": [
+              "americana",
+              "ballad",
+              "haunting",
+              "steel-guitar",
+              "slow"
+            ],
+            "moods": {
+              "danceable": 0.22,
+              "aggressive": 0.29,
+              "happy": 0.16,
+              "party": 0.06,
+              "relaxed": 0.45,
+              "sad": 0.56
+            }
+          },
+          {
+            "title": "Grandpa's Porch",
+            "length_s": 218,
+            "bpm": 80,
+            "key": "C",
+            "scale": "major",
+            "energy": 0.3,
+            "valence": 0.62,
+            "words": [
+              "americana",
+              "warm",
+              "porch",
+              "banjo",
+              "gentle",
+              "nostalgic"
+            ],
+            "moods": {
+              "danceable": 0.23,
+              "aggressive": 0.14,
+              "happy": 0.37,
+              "party": 0.11,
+              "relaxed": 0.58,
+              "sad": 0.31
+            }
+          },
+          {
+            "title": "Kerosene Moon",
+            "length_s": 269,
+            "bpm": 68,
+            "key": "E",
+            "scale": "minor",
+            "energy": 0.36,
+            "valence": 0.35,
+            "words": [
+              "americana",
+              "night",
+              "slow",
+              "lonely",
+              "moon"
+            ],
+            "moods": {
+              "danceable": 0.23,
+              "aggressive": 0.28,
+              "happy": 0.19,
+              "party": 0.08,
+              "relaxed": 0.45,
+              "sad": 0.51
+            }
+          }
+        ]
+      },
+      {
+        "id": "quartett-nebel",
+        "title": "Quartett im Nebel",
+        "artist": "Ensemble Flutkante",
+        "year": 2016,
+        "genre": "Chamber Music",
+        "plays": 119,
+        "last_played": "@date-260",
+        "starred": false,
+        "tracks": [
+          {
+            "title": "I. Ankunft im Nebel",
+            "length_s": 287,
+            "bpm": 66,
+            "key": "D",
+            "scale": "minor",
+            "energy": 0.3,
+            "valence": 0.3,
+            "words": [
+              "chamber",
+              "strings",
+              "quartet",
+              "fog",
+              "slow",
+              "dark"
+            ],
+            "moods": {
+              "danceable": 0.21,
+              "aggressive": 0.25,
+              "happy": 0.15,
+              "party": 0.05,
+              "relaxed": 0.48,
+              "sad": 0.57
+            }
+          },
+          {
+            "title": "II. Pendelverkehr",
+            "length_s": 212,
+            "bpm": 132,
+            "key": "G",
+            "scale": "major",
+            "energy": 0.55,
+            "valence": 0.55,
+            "words": [
+              "chamber",
+              "strings",
+              "energetic",
+              "rhythmic",
+              "quartet"
+            ],
+            "moods": {
+              "danceable": 0.51,
+              "aggressive": 0.3,
+              "happy": 0.38,
+              "party": 0.33,
+              "relaxed": 0.36,
+              "sad": 0.3
+            }
+          },
+          {
+            "title": "III. Scherzo der Möwen",
+            "length_s": 164,
+            "bpm": 152,
+            "key": "A",
+            "scale": "major",
+            "energy": 0.6,
+            "valence": 0.68,
+            "words": [
+              "chamber",
+              "playful",
+              "strings",
+              "pizzicato",
+              "quick"
+            ],
+            "moods": {
+              "danceable": 0.36,
+              "aggressive": 0.38,
+              "happy": 0.5,
+              "party": 0.25,
+              "relaxed": 0.34,
+              "sad": 0.2
+            }
+          },
+          {
+            "title": "IV. Ferne Lichter",
+            "length_s": 298,
+            "bpm": 58,
+            "key": "E",
+            "scale": "minor",
+            "energy": 0.22,
+            "valence": 0.45,
+            "words": [
+              "chamber",
+              "strings",
+              "slow",
+              "hopeful",
+              "distant",
+              "lights"
+            ],
+            "moods": {
+              "danceable": 0.18,
+              "aggressive": 0.15,
+              "happy": 0.23,
+              "party": 0.06,
+              "relaxed": 0.59,
+              "sad": 0.48
+            }
+          }
+        ]
+      },
+      {
+        "id": "seewarte",
+        "title": "Seewarte",
+        "artist": "Vantage Nine",
+        "year": 2013,
+        "genre": "Dub Techno",
+        "plays": 228,
+        "last_played": "@date-700",
+        "starred": false,
+        "tracks": [
+          {
+            "title": "Pegelmeldung",
+            "length_s": 291,
+            "bpm": 120,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.5,
+            "valence": 0.3,
+            "words": [
+              "dub-techno",
+              "chords",
+              "echo",
+              "deep",
+              "fog",
+              "hypnotic"
+            ],
+            "moods": {
+              "danceable": 0.42,
+              "aggressive": 0.42,
+              "happy": 0.18,
+              "party": 0.17,
+              "relaxed": 0.34,
+              "sad": 0.49
+            }
+          },
+          {
+            "title": "Kondensat",
+            "length_s": 274,
+            "bpm": 122,
+            "key": "D",
+            "scale": "minor",
+            "energy": 0.46,
+            "valence": 0.26,
+            "words": [
+              "dub-techno",
+              "dub",
+              "echo",
+              "wet",
+              "dark"
+            ],
+            "moods": {
+              "danceable": 0.39,
+              "aggressive": 0.41,
+              "happy": 0.14,
+              "party": 0.13,
+              "relaxed": 0.36,
+              "sad": 0.54
+            }
+          },
+          {
+            "title": "Rost und Rauschen",
+            "length_s": 298,
+            "bpm": 118,
+            "key": "E",
+            "scale": "minor",
+            "energy": 0.52,
+            "valence": 0.22,
+            "words": [
+              "dub-techno",
+              "noise",
+              "rust",
+              "hiss",
+              "dark"
+            ],
+            "moods": {
+              "danceable": 0.42,
+              "aggressive": 0.49,
+              "happy": 0.12,
+              "party": 0.13,
+              "relaxed": 0.31,
+              "sad": 0.54
+            }
+          },
+          {
+            "title": "Tiefe Frequenz",
+            "length_s": 262,
+            "bpm": 121,
+            "key": "G",
+            "scale": "minor",
+            "energy": 0.44,
+            "valence": 0.34,
+            "words": [
+              "dub-techno",
+              "sub",
+              "bass",
+              "warm",
+              "deep"
+            ],
+            "moods": {
+              "danceable": 0.39,
+              "aggressive": 0.35,
+              "happy": 0.2,
+              "party": 0.16,
+              "relaxed": 0.39,
+              "sad": 0.49
+            }
+          },
+          {
+            "title": "Signal 5",
+            "length_s": 243,
+            "bpm": 124,
+            "key": "B",
+            "scale": "minor",
+            "energy": 0.56,
+            "valence": 0.28,
+            "words": [
+              "dub-techno",
+              "signal",
+              "pulse",
+              "echo",
+              "night"
+            ],
+            "moods": {
+              "danceable": 0.46,
+              "aggressive": 0.48,
+              "happy": 0.17,
+              "party": 0.17,
+              "relaxed": 0.3,
+              "sad": 0.48
+            }
+          }
+        ]
+      },
+      {
+        "id": "reise-nacht",
+        "title": "Reise durch die Nacht",
+        "artist": "Weichenlaterne",
+        "year": 1976,
+        "genre": "Krautrock",
+        "plays": 142,
+        "last_played": "@date-60",
+        "starred": false,
+        "tracks": [
+          {
+            "title": "Fahrt ins Ungewisse",
+            "length_s": 299,
+            "bpm": 128,
+            "key": "E",
+            "scale": "minor",
+            "energy": 0.62,
+            "valence": 0.4,
+            "words": [
+              "krautrock",
+              "motorik",
+              "driving",
+              "hypnotic",
+              "synth",
+              "night"
+            ],
+            "moods": {
+              "danceable": 0.52,
+              "aggressive": 0.45,
+              "happy": 0.27,
+              "party": 0.27,
+              "relaxed": 0.28,
+              "sad": 0.38
+            }
+          },
+          {
+            "title": "Sodium Dawn",
+            "length_s": 262,
+            "bpm": 112,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.5,
+            "valence": 0.45,
+            "words": [
+              "krautrock",
+              "synth",
+              "analog",
+              "warm",
+              "cosmic"
+            ],
+            "moods": {
+              "danceable": 0.45,
+              "aggressive": 0.33,
+              "happy": 0.29,
+              "party": 0.25,
+              "relaxed": 0.38,
+              "sad": 0.39
+            }
+          },
+          {
+            "title": "Pulsar Pendler",
+            "length_s": 241,
+            "bpm": 136,
+            "key": "D",
+            "scale": "minor",
+            "energy": 0.68,
+            "valence": 0.38,
+            "words": [
+              "krautrock",
+              "motorik",
+              "pulse",
+              "repetitive"
+            ],
+            "moods": {
+              "danceable": 0.56,
+              "aggressive": 0.51,
+              "happy": 0.26,
+              "party": 0.28,
+              "relaxed": 0.23,
+              "sad": 0.37
+            }
+          },
+          {
+            "title": "Hauptbahnhof, 4 Uhr",
+            "length_s": 288,
+            "bpm": 96,
+            "key": "G",
+            "scale": "minor",
+            "energy": 0.4,
+            "valence": 0.3,
+            "words": [
+              "krautrock",
+              "slow",
+              "station",
+              "night",
+              "echo",
+              "spacey"
+            ],
+            "moods": {
+              "danceable": 0.36,
+              "aggressive": 0.34,
+              "happy": 0.17,
+              "party": 0.13,
+              "relaxed": 0.41,
+              "sad": 0.53
+            }
+          },
+          {
+            "title": "Letzter Zug nach Altona",
+            "length_s": 270,
+            "bpm": 124,
+            "key": "C",
+            "scale": "major",
+            "energy": 0.58,
+            "valence": 0.55,
+            "words": [
+              "krautrock",
+              "motorik",
+              "train",
+              "rhythmic",
+              "bright"
+            ],
+            "moods": {
+              "danceable": 0.53,
+              "aggressive": 0.31,
+              "happy": 0.39,
+              "party": 0.35,
+              "relaxed": 0.33,
+              "sad": 0.29
+            }
+          }
+        ]
+      },
+      {
+        "id": "slow-light",
+        "title": "Slow Light",
+        "artist": "Noor Abendroth",
+        "year": 2024,
+        "genre": "Neo-Soul",
+        "plays": 170,
+        "last_played": "@date-1",
+        "starred": true,
+        "tracks": [
+          {
+            "title": "Slow Light",
+            "length_s": 247,
+            "bpm": 86,
+            "key": "F",
+            "scale": "major",
+            "energy": 0.4,
+            "valence": 0.66,
+            "words": [
+              "neo-soul",
+              "smooth",
+              "warm",
+              "vocals",
+              "rhodes",
+              "groove"
+            ],
+            "moods": {
+              "danceable": 0.27,
+              "aggressive": 0.16,
+              "happy": 0.43,
+              "party": 0.16,
+              "relaxed": 0.51,
+              "sad": 0.26
+            }
+          },
+          {
+            "title": "Honey and Diesel",
+            "length_s": 222,
+            "bpm": 78,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.38,
+            "valence": 0.52,
+            "words": [
+              "neo-soul",
+              "laid-back",
+              "bass",
+              "sultry",
+              "vocals"
+            ],
+            "moods": {
+              "danceable": 0.25,
+              "aggressive": 0.22,
+              "happy": 0.31,
+              "party": 0.12,
+              "relaxed": 0.49,
+              "sad": 0.37
+            }
+          },
+          {
+            "title": "Third Floor Radio",
+            "length_s": 208,
+            "bpm": 92,
+            "key": "D",
+            "scale": "major",
+            "energy": 0.44,
+            "valence": 0.72,
+            "words": [
+              "neo-soul",
+              "warm",
+              "radio",
+              "groove",
+              "bright"
+            ],
+            "moods": {
+              "danceable": 0.29,
+              "aggressive": 0.15,
+              "happy": 0.49,
+              "party": 0.19,
+              "relaxed": 0.49,
+              "sad": 0.21
+            }
+          },
+          {
+            "title": "Tide Table",
+            "length_s": 264,
+            "bpm": 72,
+            "key": "G",
+            "scale": "minor",
+            "energy": 0.3,
+            "valence": 0.45,
+            "words": [
+              "neo-soul",
+              "slow",
+              "sea",
+              "intimate",
+              "vocals"
+            ],
+            "moods": {
+              "danceable": 0.22,
+              "aggressive": 0.2,
+              "happy": 0.25,
+              "party": 0.08,
+              "relaxed": 0.53,
+              "sad": 0.45
+            }
+          },
+          {
+            "title": "Stay Until the Fog Lifts",
+            "length_s": 279,
+            "bpm": 82,
+            "key": "C",
+            "scale": "major",
+            "energy": 0.36,
+            "valence": 0.6,
+            "words": [
+              "neo-soul",
+              "tender",
+              "night",
+              "soft",
+              "vocals"
+            ],
+            "moods": {
+              "danceable": 0.25,
+              "aggressive": 0.17,
+              "happy": 0.37,
+              "party": 0.13,
+              "relaxed": 0.52,
+              "sad": 0.31
+            }
+          }
+        ]
+      },
+      {
+        "id": "harbour-lights",
+        "title": "{{media.album.title}}",
+        "artist": "{{media.album.artist}}",
+        "year": "{{media.album.year}}",
+        "genre": "Soundtrack",
+        "plays": 40,
+        "last_played": "@date+0",
+        "starred": true,
+        "tracks": [
+          {
+            "title": "{{media.tracks.0.title}}",
+            "length_s": "{{media.tracks.0.length_s}}",
+            "bpm": 70,
+            "key": "D",
+            "scale": "minor",
+            "energy": 0.25,
+            "valence": 0.35,
+            "words": [
+              "cinematic",
+              "score",
+              "ambient",
+              "tide",
+              "slow",
+              "strings"
+            ],
+            "moods": {
+              "danceable": 0.19,
+              "aggressive": 0.2,
+              "happy": 0.18,
+              "party": 0.05,
+              "relaxed": 0.53,
+              "sad": 0.55
+            }
+          },
+          {
+            "title": "{{media.tracks.1.title}}",
+            "length_s": "{{media.tracks.1.length_s}}",
+            "bpm": 56,
+            "key": "A",
+            "scale": "minor",
+            "energy": 0.35,
+            "valence": 0.2,
+            "words": [
+              "cinematic",
+              "score",
+              "foghorn",
+              "dark",
+              "low",
+              "brass"
+            ],
+            "moods": {
+              "danceable": 0.22,
+              "aggressive": 0.34,
+              "happy": 0.1,
+              "party": 0.04,
+              "relaxed": 0.42,
+              "sad": 0.63
+            }
+          },
+          {
+            "title": "{{media.tracks.2.title}}",
+            "length_s": "{{media.tracks.2.length_s}}",
+            "bpm": 84,
+            "key": "G",
+            "scale": "major",
+            "energy": 0.45,
+            "valence": 0.55,
+            "words": [
+              "cinematic",
+              "score",
+              "beacon",
+              "hopeful",
+              "pulse",
+              "piano"
+            ],
+            "moods": {
+              "danceable": 0.28,
+              "aggressive": 0.24,
+              "happy": 0.35,
+              "party": 0.15,
+              "relaxed": 0.44,
+              "sad": 0.33
+            }
+          },
+          {
+            "title": "{{media.tracks.3.title}}",
+            "length_s": "{{media.tracks.3.length_s}}",
+            "bpm": 52,
+            "key": "F",
+            "scale": "minor",
+            "energy": 0.2,
+            "valence": 0.15,
+            "words": [
+              "cinematic",
+              "score",
+              "eerie",
+              "night",
+              "sparse",
+              "low"
+            ],
+            "moods": {
+              "danceable": 0.17,
+              "aggressive": 0.2,
+              "happy": 0.06,
+              "party": 0.02,
+              "relaxed": 0.49,
+              "sad": 0.75
+            }
+          }
+        ]
+      }
+    ],
+    "history": [
+      {
+        "album": "elbnebel",
+        "year": 2019,
+        "hours": 28.7
+      },
+      {
+        "album": "elbnebel",
+        "year": 2020,
+        "hours": 40.0
+      },
+      {
+        "album": "elbnebel",
+        "year": 2021,
+        "hours": 28.7
+      },
+      {
+        "album": "elbnebel",
+        "year": 2022,
+        "hours": 20.5
+      },
+      {
+        "album": "elbnebel",
+        "year": 2023,
+        "hours": 14.7
+      },
+      {
+        "album": "elbnebel",
+        "year": 2024,
+        "hours": 10.5
+      },
+      {
+        "album": "elbnebel",
+        "year": 2025,
+        "hours": 7.6
+      },
+      {
+        "album": "elbnebel",
+        "year": 2026,
+        "hours": 5.4
+      },
+      {
+        "album": "last-ferry",
+        "year": 2013,
+        "hours": 17.0
+      },
+      {
+        "album": "last-ferry",
+        "year": 2014,
+        "hours": 21.8
+      },
+      {
+        "album": "last-ferry",
+        "year": 2015,
+        "hours": 28.0
+      },
+      {
+        "album": "last-ferry",
+        "year": 2016,
+        "hours": 36.0
+      },
+      {
+        "album": "last-ferry",
+        "year": 2017,
+        "hours": 28.0
+      },
+      {
+        "album": "last-ferry",
+        "year": 2018,
+        "hours": 21.8
+      },
+      {
+        "album": "last-ferry",
+        "year": 2019,
+        "hours": 17.0
+      },
+      {
+        "album": "last-ferry",
+        "year": 2020,
+        "hours": 13.2
+      },
+      {
+        "album": "last-ferry",
+        "year": 2021,
+        "hours": 10.3
+      },
+      {
+        "album": "last-ferry",
+        "year": 2022,
+        "hours": 8.0
+      },
+      {
+        "album": "last-ferry",
+        "year": 2023,
+        "hours": 6.3
+      },
+      {
+        "album": "last-ferry",
+        "year": 2024,
+        "hours": 4.9
+      },
+      {
+        "album": "last-ferry",
+        "year": 2025,
+        "hours": 3.8
+      },
+      {
+        "album": "last-ferry",
+        "year": 2026,
+        "hours": 3.0
+      },
+      {
+        "album": "containerhafen",
+        "year": 2022,
+        "hours": 8.1
+      },
+      {
+        "album": "containerhafen",
+        "year": 2023,
+        "hours": 13.3
+      },
+      {
+        "album": "containerhafen",
+        "year": 2024,
+        "hours": 22.0
+      },
+      {
+        "album": "containerhafen",
+        "year": 2025,
+        "hours": 13.3
+      },
+      {
+        "album": "containerhafen",
+        "year": 2026,
+        "hours": 8.1
+      },
+      {
+        "album": "lieder-deich",
+        "year": 2015,
+        "hours": 10.9
+      },
+      {
+        "album": "lieder-deich",
+        "year": 2016,
+        "hours": 18.0
+      },
+      {
+        "album": "lieder-deich",
+        "year": 2017,
+        "hours": 10.9
+      },
+      {
+        "album": "lieder-deich",
+        "year": 2018,
+        "hours": 6.6
+      },
+      {
+        "album": "lieder-deich",
+        "year": 2019,
+        "hours": 4.0
+      },
+      {
+        "album": "lieder-deich",
+        "year": 2020,
+        "hours": 2.4
+      },
+      {
+        "album": "lieder-deich",
+        "year": 2021,
+        "hours": 1.5
+      },
+      {
+        "album": "lieder-deich",
+        "year": 2022,
+        "hours": 0.9
+      },
+      {
+        "album": "lieder-deich",
+        "year": 2023,
+        "hours": 0.5
+      },
+      {
+        "album": "lieder-deich",
+        "year": 2026,
+        "hours": 1.0
+      },
+      {
+        "album": "quais-nuit",
+        "year": 2013,
+        "hours": 12.1
+      },
+      {
+        "album": "quais-nuit",
+        "year": 2014,
+        "hours": 20.0
+      },
+      {
+        "album": "quais-nuit",
+        "year": 2015,
+        "hours": 12.1
+      },
+      {
+        "album": "quais-nuit",
+        "year": 2016,
+        "hours": 7.4
+      },
+      {
+        "album": "quais-nuit",
+        "year": 2017,
+        "hours": 4.5
+      },
+      {
+        "album": "quais-nuit",
+        "year": 2018,
+        "hours": 2.7
+      },
+      {
+        "album": "quais-nuit",
+        "year": 2019,
+        "hours": 1.6
+      },
+      {
+        "album": "quais-nuit",
+        "year": 2020,
+        "hours": 1.0
+      },
+      {
+        "album": "quais-nuit",
+        "year": 2021,
+        "hours": 0.6
+      },
+      {
+        "album": "quais-nuit",
+        "year": 2026,
+        "hours": 1.0
+      },
+      {
+        "album": "lichtverschmutzung",
+        "year": 2017,
+        "hours": 37.3
+      },
+      {
+        "album": "lichtverschmutzung",
+        "year": 2018,
+        "hours": 52.0
+      },
+      {
+        "album": "lichtverschmutzung",
+        "year": 2019,
+        "hours": 37.3
+      },
+      {
+        "album": "lichtverschmutzung",
+        "year": 2020,
+        "hours": 26.7
+      },
+      {
+        "album": "lichtverschmutzung",
+        "year": 2021,
+        "hours": 19.1
+      },
+      {
+        "album": "lichtverschmutzung",
+        "year": 2022,
+        "hours": 13.7
+      },
+      {
+        "album": "lichtverschmutzung",
+        "year": 2023,
+        "hours": 9.8
+      },
+      {
+        "album": "lichtverschmutzung",
+        "year": 2024,
+        "hours": 7.0
+      },
+      {
+        "album": "lichtverschmutzung",
+        "year": 2025,
+        "hours": 5.0
+      },
+      {
+        "album": "lichtverschmutzung",
+        "year": 2026,
+        "hours": 3.6
+      },
+      {
+        "album": "empty-flat",
+        "year": 2021,
+        "hours": 6.1
+      },
+      {
+        "album": "empty-flat",
+        "year": 2022,
+        "hours": 10.0
+      },
+      {
+        "album": "empty-flat",
+        "year": 2023,
+        "hours": 16.6
+      },
+      {
+        "album": "empty-flat",
+        "year": 2024,
+        "hours": 27.3
+      },
+      {
+        "album": "empty-flat",
+        "year": 2025,
+        "hours": 45.0
+      },
+      {
+        "album": "empty-flat",
+        "year": 2026,
+        "hours": 27.3
+      },
+      {
+        "album": "vollidioten",
+        "year": 2013,
+        "hours": 15.0
+      },
+      {
+        "album": "vollidioten",
+        "year": 2014,
+        "hours": 9.1
+      },
+      {
+        "album": "vollidioten",
+        "year": 2015,
+        "hours": 5.5
+      },
+      {
+        "album": "vollidioten",
+        "year": 2016,
+        "hours": 3.3
+      },
+      {
+        "album": "vollidioten",
+        "year": 2017,
+        "hours": 2.0
+      },
+      {
+        "album": "vollidioten",
+        "year": 2018,
+        "hours": 1.2
+      },
+      {
+        "album": "vollidioten",
+        "year": 2019,
+        "hours": 0.7
+      },
+      {
+        "album": "vollidioten",
+        "year": 2020,
+        "hours": 0.5
+      },
+      {
+        "album": "vollidioten",
+        "year": 2026,
+        "hours": 1.0
+      },
+      {
+        "album": "deep-water",
+        "year": 2023,
+        "hours": 18.2
+      },
+      {
+        "album": "deep-water",
+        "year": 2024,
+        "hours": 30.0
+      },
+      {
+        "album": "deep-water",
+        "year": 2025,
+        "hours": 18.2
+      },
+      {
+        "album": "deep-water",
+        "year": 2026,
+        "hours": 11.0
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2014,
+        "hours": 20.1
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2015,
+        "hours": 28.0
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2016,
+        "hours": 20.1
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2017,
+        "hours": 14.4
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2018,
+        "hours": 10.3
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2019,
+        "hours": 7.4
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2020,
+        "hours": 5.3
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2021,
+        "hours": 3.8
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2022,
+        "hours": 2.7
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2023,
+        "hours": 1.9
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2024,
+        "hours": 1.4
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2025,
+        "hours": 1.0
+      },
+      {
+        "album": "harbour-highlife",
+        "year": 2026,
+        "hours": 1.0
+      },
+      {
+        "album": "schaufenster",
+        "year": 2013,
+        "hours": 0.8
+      },
+      {
+        "album": "schaufenster",
+        "year": 2014,
+        "hours": 1.3
+      },
+      {
+        "album": "schaufenster",
+        "year": 2015,
+        "hours": 2.2
+      },
+      {
+        "album": "schaufenster",
+        "year": 2016,
+        "hours": 3.6
+      },
+      {
+        "album": "schaufenster",
+        "year": 2017,
+        "hours": 5.9
+      },
+      {
+        "album": "schaufenster",
+        "year": 2018,
+        "hours": 9.7
+      },
+      {
+        "album": "schaufenster",
+        "year": 2019,
+        "hours": 16.0
+      },
+      {
+        "album": "schaufenster",
+        "year": 2020,
+        "hours": 9.7
+      },
+      {
+        "album": "schaufenster",
+        "year": 2021,
+        "hours": 5.9
+      },
+      {
+        "album": "schaufenster",
+        "year": 2022,
+        "hours": 3.6
+      },
+      {
+        "album": "schaufenster",
+        "year": 2023,
+        "hours": 2.2
+      },
+      {
+        "album": "schaufenster",
+        "year": 2024,
+        "hours": 1.3
+      },
+      {
+        "album": "schaufenster",
+        "year": 2025,
+        "hours": 0.8
+      },
+      {
+        "album": "schaufenster",
+        "year": 2026,
+        "hours": 1.0
+      },
+      {
+        "album": "nebelhorn-studies",
+        "year": 2020,
+        "hours": 7.3
+      },
+      {
+        "album": "nebelhorn-studies",
+        "year": 2021,
+        "hours": 12.0
+      },
+      {
+        "album": "nebelhorn-studies",
+        "year": 2022,
+        "hours": 7.3
+      },
+      {
+        "album": "nebelhorn-studies",
+        "year": 2023,
+        "hours": 4.4
+      },
+      {
+        "album": "nebelhorn-studies",
+        "year": 2024,
+        "hours": 2.7
+      },
+      {
+        "album": "nebelhorn-studies",
+        "year": 2025,
+        "hours": 1.6
+      },
+      {
+        "album": "nebelhorn-studies",
+        "year": 2026,
+        "hours": 1.0
+      },
+      {
+        "album": "dashboard-dust",
+        "year": 2013,
+        "hours": 38.0
+      },
+      {
+        "album": "dashboard-dust",
+        "year": 2014,
+        "hours": 23.0
+      },
+      {
+        "album": "dashboard-dust",
+        "year": 2015,
+        "hours": 14.0
+      },
+      {
+        "album": "dashboard-dust",
+        "year": 2016,
+        "hours": 8.5
+      },
+      {
+        "album": "dashboard-dust",
+        "year": 2017,
+        "hours": 5.1
+      },
+      {
+        "album": "dashboard-dust",
+        "year": 2018,
+        "hours": 3.1
+      },
+      {
+        "album": "dashboard-dust",
+        "year": 2019,
+        "hours": 1.9
+      },
+      {
+        "album": "dashboard-dust",
+        "year": 2020,
+        "hours": 1.1
+      },
+      {
+        "album": "dashboard-dust",
+        "year": 2021,
+        "hours": 0.7
+      },
+      {
+        "album": "dashboard-dust",
+        "year": 2022,
+        "hours": 0.4
+      },
+      {
+        "album": "dashboard-dust",
+        "year": 2025,
+        "hours": 1.0
+      },
+      {
+        "album": "quartett-nebel",
+        "year": 2016,
+        "hours": 6.1
+      },
+      {
+        "album": "quartett-nebel",
+        "year": 2017,
+        "hours": 10.0
+      },
+      {
+        "album": "quartett-nebel",
+        "year": 2018,
+        "hours": 6.1
+      },
+      {
+        "album": "quartett-nebel",
+        "year": 2019,
+        "hours": 3.7
+      },
+      {
+        "album": "quartett-nebel",
+        "year": 2020,
+        "hours": 2.2
+      },
+      {
+        "album": "quartett-nebel",
+        "year": 2021,
+        "hours": 1.4
+      },
+      {
+        "album": "quartett-nebel",
+        "year": 2022,
+        "hours": 0.8
+      },
+      {
+        "album": "quartett-nebel",
+        "year": 2023,
+        "hours": 0.5
+      },
+      {
+        "album": "quartett-nebel",
+        "year": 2026,
+        "hours": 1.0
+      },
+      {
+        "album": "seewarte",
+        "year": 2013,
+        "hours": 25.0
+      },
+      {
+        "album": "seewarte",
+        "year": 2014,
+        "hours": 17.9
+      },
+      {
+        "album": "seewarte",
+        "year": 2015,
+        "hours": 12.8
+      },
+      {
+        "album": "seewarte",
+        "year": 2016,
+        "hours": 9.2
+      },
+      {
+        "album": "seewarte",
+        "year": 2017,
+        "hours": 6.6
+      },
+      {
+        "album": "seewarte",
+        "year": 2018,
+        "hours": 4.7
+      },
+      {
+        "album": "seewarte",
+        "year": 2019,
+        "hours": 3.4
+      },
+      {
+        "album": "seewarte",
+        "year": 2020,
+        "hours": 2.4
+      },
+      {
+        "album": "seewarte",
+        "year": 2021,
+        "hours": 1.7
+      },
+      {
+        "album": "seewarte",
+        "year": 2022,
+        "hours": 1.2
+      },
+      {
+        "album": "seewarte",
+        "year": 2023,
+        "hours": 0.9
+      },
+      {
+        "album": "seewarte",
+        "year": 2024,
+        "hours": 1.0
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2015,
+        "hours": 0.4
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2016,
+        "hours": 0.7
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2017,
+        "hours": 1.1
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2018,
+        "hours": 1.9
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2019,
+        "hours": 3.1
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2020,
+        "hours": 5.2
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2021,
+        "hours": 8.5
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2022,
+        "hours": 14.0
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2023,
+        "hours": 8.5
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2024,
+        "hours": 5.2
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2025,
+        "hours": 3.1
+      },
+      {
+        "album": "reise-nacht",
+        "year": 2026,
+        "hours": 1.9
+      },
+      {
+        "album": "slow-light",
+        "year": 2024,
+        "hours": 15.8
+      },
+      {
+        "album": "slow-light",
+        "year": 2025,
+        "hours": 26.0
+      },
+      {
+        "album": "slow-light",
+        "year": 2026,
+        "hours": 15.8
+      },
+      {
+        "album": "harbour-lights",
+        "year": 2026,
+        "hours": 9.0
+      }
+    ]
+  }
+}

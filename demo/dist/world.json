@@ -11168,7 +11168,7 @@
   ]
  },
  "music": {
-  "note": "Navidrome and AudioMuse-AI of klang's demo: the studio's library. Per track bpm, key, scale, energy and valence (0 dark .. 1 bright), mood and sound words (text search) and AudioMuse-style moods. plays = hours / album length; last_played is a day relative to today (@date-N); history = hours per album and year since 2013, consistent with plays and last_played. Harbour Lights is Theo's score from media.",
+  "note": "Navidrome and AudioMuse-AI of klang's demo: the studio's library. Per track bpm, key, scale, energy and valence (0 dark .. 1 bright), mood and sound words (text search) and AudioMuse-style moods. plays = hours / album length; last_played is a day relative to today (@date-N); history = hours per album and year since 2013, consistent with plays, and with last_played as seen from 2026-11-07 to 2026-12-01 (its years are fixed). Harbour Lights is Theo's score from media.",
   "albums": [
    {
     "id": "elbnebel",
@@ -12502,7 +12502,7 @@
    {
     "id": "schaufenster",
     "title": "Tanz im Schaufenster",
-    "artist": "Neonkind",
+    "artist": "Kioskgewitter",
     "year": 1984,
     "genre": "Synthpop",
     "plays": 199,
